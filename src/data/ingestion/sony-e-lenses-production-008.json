@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-008",
+  "baselineCommit": "9086715c8d145dbea0aa29e3da7a4f036c20233f",
+  "canonicalBaselineSha256": "6636ec058062c045169deb3db11a103701a6ea9c4a13cc258f64a2ab1761c166",
+  "startWorkingTree": "clean",
+  "originMainVerified": "9086715c8d145dbea0aa29e3da7a4f036c20233f",
+  "preflightReference": "sony-e-lenses-special-preflight-007.json",
+  "inventoryReference": "sony-e-lenses-current-2026-10-15.json",
+  "officialCurrentReview": {
+    "url": "https://www.sony.co.kr/lenses/gallery",
+    "accessedAt": "2026-11-20T03:39:49.590Z",
+    "renderedCards": 73,
+    "renderedModelCodes": [
+      "SEL400F45GM",
+      "SEL600F63GM",
+      "SEL814G",
+      "SEL100400",
+      "SEL100400MC",
+      "SEL28702",
+      "SEL100M28GM",
+      "SEL50150GM",
+      "SEL400800G",
+      "SEL16F18G",
+      "SEL2870GM",
+      "SEL85F14GM2",
+      "SEL1625G",
+      "SEL2450G",
+      "SEL300F28GM",
+      "SEL1635GM2",
+      "SEL70200G2",
+      "SEL50F14GM",
+      "SEL2070G",
+      "SELP1020G",
+      "SEL15F14G",
+      "SEL11F18",
+      "SEL2470GM2",
+      "SELP1635G",
+      "SEL70200GM2",
+      "SEL14F18GM",
+      "SEL24F28G",
+      "SEL40F25G",
+      "SEL50F25G",
+      "SEL50F12GM",
+      "SEL35F14GM",
+      "SELC1635G",
+      "SEL2860",
+      "SEL1224GM",
+      "SEL20F18G",
+      "SEL1655G",
+      "SEL35F28Z",
+      "SEL55F18Z",
+      "SEL70200G",
+      "SEL70200GM",
+      "SEL85F14GM",
+      "SEL90M28G",
+      "SEL100F28GM",
+      "SEL14TC",
+      "SEL20TC",
+      "SEL70350G",
+      "SEL600F40GM",
+      "SEL35F18F",
+      "SEL200600G",
+      "SEL135F18GM",
+      "SEL400F28GM",
+      "SEL24F14GM",
+      "SEL24105G",
+      "SEL1635GM",
+      "SEL1224G",
+      "SEL100400GM",
+      "SEL85F18",
+      "SELP18105G",
+      "SEL20F28",
+      "SEL24240",
+      "SEL2470GM",
+      "SEL2470Z",
+      "SEL24F18Z",
+      "SEL28F20",
+      "SELP28135G",
+      "SEL30M35",
+      "SEL35F14Z",
+      "SEL50F14Z",
+      "SEL50F18",
+      "SEL50F18F",
+      "SEL50M28",
+      "SEL55210",
+      "SEL70300G"
+    ],
+    "current": 69,
+    "upcoming": [
+      "SEL814G",
+      "SEL28702"
+    ],
+    "teleconverters": [
+      "SEL14TC",
+      "SEL20TC"
+    ],
+    "completedBefore": 68,
+    "delta": []
+  },
+  "selection": {
+    "fixedBeforeWorker": true,
+    "fixedAt": "2026-11-20T03:41:58.090Z",
+    "codes": [
+      "SEL100F28GM"
+    ],
+    "reason": "Single STF pilot explicitly authorized after F/T consumer inspection."
+  },
+  "recommendationInspection": {
+    "schemaDecision": "F-number 2.8 is physically correct for existing leaf; T5.6/T22 and APD remain provenance-only. No new field required.",
+    "observedBrightnessRisk": "compareLens treats equal F2.8 lenses as maintained brightness and ignores STF transmission. evaluateScenario can use the aperture row as a tradeoff penalty. Explicit lowLight comparison remains UNKNOWN.",
+    "fNumberIsExposureEquivalent": false,
+    "safetyGate": {
+      "identity": true,
+      "strictContractCompatible": true,
+      "FAndTSeparated": true,
+      "focusConditionsRepresentable": true,
+      "noDuplicate": true,
+      "officialProvenance": true,
+      "consumerAnalysis": true,
+      "regressionRequired": true,
+      "regressionPassed": true
+    },
+    "observedAt": "2026-11-20T03:43:11.766Z",
+    "defaultCatalogMakesCandidate": true,
+    "equalF2p8BrightnessRow": {
+      "key": "aperture",
+      "label": "렌즈 밝기",
+      "status": "maintained",
+      "strength": 0,
+      "summary": "F2.8–2.8 → F2.8–2.8",
+      "details": [
+        "광각·망원 끝의 최대 조리개를 비교합니다. 서로 다른 초점거리의 동일 화각 실측이나 시스템 저조도 성능을 뜻하지 않습니다.",
+        "최대 조리개 값이 같습니다."
+      ]
+    },
+    "f4BrightnessRow": {
+      "key": "aperture",
+      "label": "렌즈 밝기",
+      "status": "improved",
+      "strength": 25.728658641487918,
+      "summary": "F4–4 → F2.8–2.8",
+      "details": [
+        "광각·망원 끝의 최대 조리개를 비교합니다. 서로 다른 초점거리의 동일 화각 실측이나 시스템 저조도 성능을 뜻하지 않습니다.",
+        "최대 조리개가 밝아집니다."
+      ]
+    },
+    "lowLightGoal": {
+      "key": "lowLight",
+      "label": "저조도",
+      "status": "unknown",
+      "strength": null,
+      "summary": "비교 데이터 부족",
+      "details": [
+        "저조도 비교 근거가 아직 DB에 없습니다."
+      ]
+    },
+    "actualScenarioScoresIgnoreTransmission": true,
+    "firstPurchaseDefaultContainsSTF": false,
+    "portraitOrBlurFormulaFound": false,
+    "inspectionComplete": true,
+    "backlog": "docs/OBJECTIVE_DB_STF_BRIGHTNESS_BACKLOG.md",
+    "issueResolved": false
+  },
+  "products": [
+    {
+      "manufacturerModelCode": "SEL100F28GM",
+      "productId": "sony-fe-100-f28-stf-gm-oss",
+      "officialName": "FE 100mm F2.8 STF GM OSS",
+      "canonicalName": "Sony FE 100mm F2.8 STF GM OSS",
+      "existing": false,
+      "classification": "released/current",
+      "state": "canonicalized",
+      "type": "prime",
+      "formatCoverage": "full-frame",
+      "focal": {
+        "min": 100,
+        "max": 100
+      },
+      "aperture": {
+        "wide": 2.8,
+        "tele": 2.8
+      },
+      "stabilization": true,
+      "minFocusM": 0.57,
+      "minFocusConditions": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+      "filterMm": 72,
+      "weightG": 700,
+      "diameterLengthMm": [
+        85.2,
+        118.1
+      ],
+      "weightConditions": "Published lens mass; hood/caps and other accessory inclusion unspecified.",
+      "maximumTransmissionTStop": 5.6,
+      "minimumTransmissionTStop": 22,
+      "minimumFNumber": 20,
+      "focusRanges": [
+        {
+          "position": "0.85 m–infinity",
+          "minimumFocusM": 0.85,
+          "maximumMagnification": 0.14
+        },
+        {
+          "position": "0.57 m–1.0 m",
+          "minimumFocusM": 0.57,
+          "maximumMagnification": 0.25
+        }
+      ],
+      "sources": [
+        {
+          "role": "product",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+          "accessedAt": "2026-11-20T03:39:50.877Z",
+          "region": "KR",
+          "language": "ko",
+          "excerpt": "FE 100mm F2.8 STF GM OSS / SEL100F28GM. 뛰어난 보케를 위한 광학 아포디제이션(APD) 부품. DDSSM 자동 초점. “T” 표시는 렌즈의 노출을 결정할 때 사용합니다(실제 빛 투과율을 바탕으로 렌즈의 밝기를 나타냅니다). 최소 초점 거리: 0.85m (0.85m–∞에서); 0.57m (0.57m–1.0m에서). 최대 배율: 0.14 (0.85m–∞에서); 0.25 (0.57m–1.0m에서)."
+        },
+        {
+          "role": "spec",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+          "accessedAt": "2026-11-20T03:39:51.809Z",
+          "region": "KR",
+          "language": "ko",
+          "excerpt": "SEL100F28GM. 마운트: 소니 E-마운트. 포맷: 35mm 풀프레임. 초점 거리(MM): 100. 최대 구경(F): F2.8(T5.6). 최소 조리개(F): F20(T22). 최소 초점 거리: 0.85m (0.85m–∞에서); 0.57m (0.57m–1.0m에서). 최대 배율: 0.14 (0.85m–∞에서); 0.25 (0.57m–1.0m에서). 필터 직경(MM): 72. 손떨림 보정: Optical SteadyShot. 치수(D X L): 85.2 x 118.1mm. 무게: 700g."
+        },
+        {
+          "role": "usa",
+          "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+          "accessedAt": "2026-11-20T03:39:51.813Z",
+          "region": "US",
+          "language": "en",
+          "excerpt": "SEL100F28GM. Sony E-mount; 35mm full-frame; Focal Length(mm): 100. Maximum Aperture(F): F2.8 (T5.6). Minimum Aperture(F): F20 (T22). Minimum Focus Distance: 2.79 ft/0.85 m (at 0.85m–∞ position); 1.87 ft/0.57 m (at 0.57m–1.0m position). Maximum Magnification ratio (X): 0.14 (0.85m–∞); 0.25 (0.57m–1.0m). Optical SteadyShot. Filter Diameter(mm): 72. Weight: 24.7 oz (700g). Dimensions(D x L): 85.2 x 118.1 mm."
+        }
+      ],
+      "workerTaskId": "production-sony-e-lenses-008-sel100f28gm",
+      "identity": {
+        "name": "Sony FE 100mm F2.8 STF GM OSS",
+        "brand": "Sony",
+        "model": "SEL100F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "sourceIds": [
+        "source-2f331876cefe70a4",
+        "source-8bf0a91349bdecfd",
+        "source-34907cff5ee22ffb"
+      ]
+    }
+  ],
+  "workerTasks": [
+    {
+      "code": "SEL100F28GM",
+      "taskId": "production-sony-e-lenses-008-sel100f28gm",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "usage": {
+            "inputTokens": 1448,
+            "outputTokens": 525,
+            "totalTokens": 1973,
+            "cacheHitTokens": 0,
+            "cacheMissTokens": 1448,
+            "estimatedCostUSD": null,
+            "costBasis": null
+          },
+          "summary": "{\"model\":\"SEL100F28GM\",\"name\":\"FE 100mm F2.8 STF GM OSS\",\"mount\":\"Sony E\",\"formatCoverage\":\"full-frame\",\"type\":\"prime\",\"focal\":{\"minMm\":100,\"maxMm\":100},\"aperture\":{\"maximumFNumberWide\":2.8,\"maximumFNumberTele\":2.8},\"maximumTransmissionTStop\":5.6,\"minimumTransmissionTStop\":22,\"minimumFNumber\":20,\"stabilization\":true,\"focusRanges\":[{\"position\":\"0.85m-∞\",\"minimumFocusM\":0.85,\"maximumMagnification\":0.14},{\"position\":\"0.57m-1.0m\",\"minimumFocusM\":0.57,\"maximumMagnification\":0.25}],\"filterMm\":72,\"diameterLengthMm\":{\"diameterMm\":85.2,\"lengthMm\":118.1},\"weightG\":700,\"weightConditions\":null,\"opticalFeatures\":{\"feature\":\"STF/APD\",\"details\":\"Optical apodization (APD) element for smooth bokeh; DDSSM autofocus. T-stop markings reflect actual light transmission for exposure; F-number denotes geometric aperture.\",\"sources\":[\"https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm\",\"https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications\",\"https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications\"]}}",
+          "warnings": [
+            "Optical apodization is described qualitatively as STF/APD; no measured exposure or bokeh scores were provided or invented.",
+            "Weight conditions not specified in sources; set to null.",
+            "Minimum T-stop 22 paired by source with minimum F-number F20; both retained separately.",
+            "Dimensions and weight from spec/usa excerpts; accessory mass not addressed."
+          ],
+          "error": null
+        }
+      ],
+      "review": {
+        "adoptedAttempt": 1,
+        "result": "Correct F2.8 and T5.6/T22 separation and both paired focus ranges. Map worker field names to existing contract. No numerical F/T correction needed.",
+        "weightBasis": "UNKNOWN accessory inclusion preserved."
+      }
+    }
+  ],
+  "checkpoint": {
+    "stage": "canonicalized",
+    "productionApplied": true,
+    "reviewedDiffDigest": "117a7976f8f0594ab1435dd4e95eeaaedf1a7de3b8d5cf58b9806960d71acf1e",
+    "verifiedAt": "2026-11-20T03:50:28.234Z",
+    "resumeAt": "Pilot 008 is complete. Review changes and commit only when authorized. Next session: clean tree and fresh Sony E-Mount Lens Coverage Audit. Do not repeat worker/raw/approval/apply; current brightness/transmission issue remains unresolved in separate backlog."
+  },
+  "countsBefore": {
+    "bodies": 165,
+    "lenses": 98,
+    "total": 263
+  },
+  "countsAfter": {
+    "bodies": 165,
+    "lenses": 99,
+    "total": 264
+  },
+  "sourceConflicts": [],
+  "productionStatistics": {
+    "current": 69,
+    "completedBefore": 68,
+    "completedAfter": 69,
+    "remaining": 0,
+    "upcoming": 2,
+    "teleconverters": 2,
+    "newProducts": 1,
+    "existingProducts": 0,
+    "rawSources": 3,
+    "claims": 22,
+    "verifiedFieldEvidence": 10,
+    "unknownSpecLeaves": 0,
+    "finalCoverageAuditRequired": true
+  },
+  "approval": {
+    "approvalId": "approval-9d70e67a4ff1945a0b92de14973edf6b1cd60455d76a54bc2fe183014742340c",
+    "diffDigest": "117a7976f8f0594ab1435dd4e95eeaaedf1a7de3b8d5cf58b9806960d71acf1e",
+    "approvedAt": "2026-11-20T03:45:08.138Z",
+    "approvedBy": {
+      "name": "Codex",
+      "method": "cli-explicit"
+    },
+    "operation": "new-product",
+    "acceptedClaims": 22
+  },
+  "workerTotals": {
+    "inputTokens": 1448,
+    "outputTokens": 525,
+    "totalTokens": 1973
+  },
+  "workerStats": {
+    "tasks": 1,
+    "apiCalls": 1,
+    "retries": 0,
+    "failures": 0,
+    "timeouts": 0,
+    "unknownUsageCalls": 0,
+    "publicFixturesRemoved": true,
+    "projectCodeOrCanonicalSent": false
+  },
+  "verification": {
+    "bodies": 165,
+    "lenses": 99,
+    "totalProducts": 264,
+    "fieldEvidence": 10,
+    "totalClaims": 22,
+    "rawSources": 3,
+    "accessedAtRange": [
+      "2026-11-20T03:39:50.877Z",
+      "2026-11-20T03:39:51.813Z"
+    ],
+    "protectedCount": 1068,
+    "canonicalValidation": true,
+    "oldArtifactsUnchanged": true,
+    "identityAppendOnly": true,
+    "canonicalDigest": "7123f9c84f001269e292d9f4269623ce8fdadf083b6f50e55f631869c3bc6da5",
+    "tests": {
+      "full": 530,
+      "objective": 503,
+      "lens": 148,
+      "body": 246
+    },
+    "testFailures": 0,
+    "build": true,
+    "buildWarning": "Existing Vite chunk size warning above 500 kB",
+    "nodeCheck": true,
+    "diffCheck": true,
+    "apply": {
+      "status": "canonicalized",
+      "batchId": "production-sony-e-lenses-008",
+      "approvalId": "approval-9d70e67a4ff1945a0b92de14973edf6b1cd60455d76a54bc2fe183014742340c",
+      "canonicalDigest": "7123f9c84f001269e292d9f4269623ce8fdadf083b6f50e55f631869c3bc6da5"
+    },
+    "reapply": {
+      "status": "already-canonicalized",
+      "batchId": "production-sony-e-lenses-008",
+      "canonicalMatches": true
+    },
+    "gitStatus": {
+      "branch": "main",
+      "modifiedTrackedPaths": 3,
+      "untrackedFiles": 16,
+      "totalChangedFiles": 19,
+      "committed": false,
+      "pushed": false
+    }
+  },
+  "futurePlan": {
+    "next": "Sony E-Mount Lens Coverage Audit",
+    "finalCoverageDeclared": false,
+    "recommendationBrightnessBacklog": "docs/OBJECTIVE_DB_STF_BRIGHTNESS_BACKLOG.md",
+    "remainingCurrentModels": [],
+    "upcoming": [
+      "SEL814G",
+      "SEL28702"
+    ],
+    "teleconverters": [
+      "SEL14TC",
+      "SEL20TC"
+    ],
+    "qualityBacklog": [
+      "STF/cine F-number versus transmission consumption",
+      "Independent dimensions/magnification representation",
+      "Focus selector / AF-MF conditional consumption",
+      "Accessory weight basis",
+      "SEL400F28GM unresolved official 2895/2897g difference",
+      "Rear filter UNKNOWN",
+      "Pricing phase separate"
+    ]
+  }
+}

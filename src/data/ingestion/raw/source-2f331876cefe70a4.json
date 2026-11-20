@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+  "documentTitle": "Sony SEL100F28GM — product",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:39:50.877Z",
+  "evidenceScope": "Exact-model STF F-number and T-stop separated; both focus positions preserved.",
+  "evidenceExcerpt": [
+    {
+      "field": "FE 100mm F2.8 STF GM OSS",
+      "value": 100,
+      "unit": "mm"
+    },
+    {
+      "field": "0.57m only at 0.57m–1.0m position; 0.85m at 0.85m–infinity",
+      "value": 0.57,
+      "unit": "m"
+    },
+    {
+      "field": "FE 100mm F2.8 STF GM OSS / SEL100F28GM",
+      "value": {
+        "manufacturerModelCode": "SEL100F28GM",
+        "productType": "lens",
+        "identity": {
+          "name": "Sony FE 100mm F2.8 STF GM OSS",
+          "brand": "Sony",
+          "model": "SEL100F28GM",
+          "aliases": [],
+          "mount": "Sony E",
+          "type": "prime"
+        }
+      },
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-100-f28-stf-gm-oss",
+      "manufacturerModelCode": "SEL100F28GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 100mm F2.8 STF GM OSS",
+        "brand": "Sony",
+        "model": "SEL100F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 100,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Official STF optical features",
+            "row": "FE 100mm F2.8 STF GM OSS"
+          },
+          "conditions": {
+            "STF": true,
+            "apodization": true,
+            "autofocusMechanism": "DDSSM",
+            "sourceOptics": "APD optical element for smooth background bokeh; no numeric bokeh or exposure score.",
+            "transmissionExplanation": "T markings determine exposure from actual light transmission, unlike geometric f-number."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 1,
+          "rawValue": 0.57,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "0.57m only at 0.57m–1.0m position; 0.85m at 0.85m–infinity"
+          },
+          "conditions": {
+            "representativePosition": "0.57 m–1.0 m",
+            "representativeMinimumFocusM": 0.57,
+            "representativeMaximumMagnification": 0.25,
+            "focusRanges": [
+              {
+                "position": "0.85 m–infinity",
+                "minimumFocusM": 0.85,
+                "maximumMagnification": 0.14
+              },
+              {
+                "position": "0.57 m–1.0 m",
+                "minimumFocusM": 0.57,
+                "maximumMagnification": 0.25
+              }
+            ],
+            "selector": "macro range switching ring",
+            "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        }
+      ],
+      "identityEvidence": {
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Official exact-model product",
+          "row": "SEL100F28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "Codex"
+      }
+    }
+  ],
+  "contentDigest": "9483df38d7f8b174be52b8a8adeb2a8af359faed081bcad4a8a701c16103c665",
+  "sourceId": "source-2f331876cefe70a4"
+}

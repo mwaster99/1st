@@ -1,5 +1,15 @@
 # Objective DB v0.4 진행 기록
 
+## Lens phase — Sony STF Production Pilot 008 완료 — 2026-11-20
+
+SEL100F28GM 1개를 단일 atomic transaction으로 신규 등록했다. Canonical **165/98/263 → 165/99/264**. 공식 갤러리73카드에서 현행69/upcoming2/TC2를 재확인했고 Batch001~008 production 기록은 **69/69, 현행 미처리0**이다. 최종 coverage 완료 선언은 별도 audit 이후에만 한다.
+
+Canonical 최대 조리개는 geometric **F2.8**, 공식 **T5.6/T22·최소 F20·STF/APD**는 provenance에 분리 보존했다. 일반0.85m/0.14×와 근접0.57m/0.25×의 selector 조건, actual100mm/Sony E/full-frame/OSS/72mm/700g를 검증했다. 공식3source/22claim/verified fieldEvidence10, 실제 조회 UTC **03:39:50.877Z–03:39:51.813Z**. Worker 독립 task/API1회, input1448/output525/**total1973**, retry/failure0, public fixture 삭제.
+
+**추천 밝기 해석은 미해결:** 실제 후보에 STF가 포함되며 compareLens는 일반F2.8과 밝기 유지로 표시하고 T-stop을 사용하지 않는다. 명시적 lowLight 점수는 UNKNOWN이며 F기반 인물/보케 점수식은 없다. 엔진/UI/schema를 변경하지 않고 [별도 후속 과제](OBJECTIVE_DB_STF_BRIGHTNESS_BACKLOG.md)에 재현과 수정 계획을 남겼다.
+
+전체 **530/530**, Objective **503/503**, Sony lens **148/148**, 기존 body/brand **246/246** 테스트 및 canonical/build/node/diff 통과. 실제 **already-canonicalized / canonicalMatches:true**, 기존 src/scripts 보호파일1068개 hash 동일. [42항목 완료보고](OBJECTIVE_DB_SONY_LENS_PRODUCTION_008.md) · [완료·재개 checkpoint](../src/data/ingestion/sony-e-lenses-production-008.json). Commit/push하지 않았다. 다음은 변경 검토·commit/clean 후 **Sony E-Mount Lens Coverage Audit**이며 이번 worker/raw/apply를 반복하지 않는다.
+
 ## Lens phase — Sony Production Batch 007 완료 — 2026-11-20
 
 특수 렌즈 10개 신규를 단일 atomic transaction으로 반영했다. Canonical **165/88/253 → 165/98/263**, Sony 현행 **68/69 완료**, STF SEL100F28GM 1개 잔여. Macro 1.4k는 공식 USA/Asia 1.4×와 대조, 시네 F2.8/T3.1 분리. Rear 필터 4개 및 SEL400F28GM 미해결 2895/2897g 무게는 UNKNOWN. 공식 raw 30개, verified fieldEvidence 95개, 기존 sealed artifact 해시 일치.

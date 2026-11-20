@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-008",
+  "canonicalBaselineDigest": "6636ec058062c045169deb3db11a103701a6ea9c4a13cc258f64a2ab1761c166",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-008",
+      "productId": "sony-fe-100-f28-stf-gm-oss",
+      "productName": "Sony FE 100mm F2.8 STF GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-100-f28-stf-gm-oss",
+        "name": "Sony FE 100mm F2.8 STF GM OSS",
+        "brand": "Sony",
+        "model": "SEL100F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 100,
+            "max": 100
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": 700,
+          "stabilization": true,
+          "filterMm": 72,
+          "minFocusM": 0.57,
+          "minFocusConditions": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-2f331876cefe70a4",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-82cb13d1a0ceace72942",
+          "sourceId": "source-2f331876cefe70a4",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-82cb13d1a0ceace72942",
+        "sourceId": "source-2f331876cefe70a4",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Official exact-model product",
+          "row": "SEL100F28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "Codex",
+        "source": {
+          "sourceId": "source-2f331876cefe70a4",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+          "documentTitle": "Sony SEL100F28GM — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-bf6991dbf74b57a2beb9",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Maximum Aperture (F): F2.8 (T5.6)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "publishedMaximum": "F2.8 (T5.6)",
+              "publishedMinimum": "F20 (T22)",
+              "maximumTransmissionTStop": 5.6,
+              "minimumTransmissionTStop": 22,
+              "minimumFNumber": 20,
+              "STF": true,
+              "apodization": true,
+              "transmissionDistinctFromFNumber": true,
+              "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-ae0a2c3734012b6e9af9",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Maximum Aperture (F): F2.8 (T5.6)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "publishedMaximum": "F2.8 (T5.6)",
+              "publishedMinimum": "F20 (T22)",
+              "maximumTransmissionTStop": 5.6,
+              "minimumTransmissionTStop": 22,
+              "minimumFNumber": 20,
+              "STF": true,
+              "apodization": true,
+              "transmissionDistinctFromFNumber": true,
+              "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-f6d39ff75c7509651f92",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Maximum Aperture (F): F2.8 (T5.6)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "publishedMaximum": "F2.8 (T5.6)",
+              "publishedMinimum": "F20 (T22)",
+              "maximumTransmissionTStop": 5.6,
+              "minimumTransmissionTStop": 22,
+              "minimumFNumber": 20,
+              "STF": true,
+              "apodization": true,
+              "transmissionDistinctFromFNumber": true,
+              "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-1d7eba05990cddb5216b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Maximum Aperture (F): F2.8 (T5.6)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "publishedMaximum": "F2.8 (T5.6)",
+              "publishedMinimum": "F20 (T22)",
+              "maximumTransmissionTStop": 5.6,
+              "minimumTransmissionTStop": 22,
+              "minimumFNumber": 20,
+              "STF": true,
+              "apodization": true,
+              "transmissionDistinctFromFNumber": true,
+              "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 72,
+          "unit": "mm",
+          "claimId": "claim-ded799f611946d2b99a3",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Filter Diameter (mm)"
+            },
+            "conditions": {}
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 72,
+          "unit": "mm",
+          "claimId": "claim-af5958425b4b043843e9",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Filter Diameter (mm)"
+            },
+            "conditions": {}
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-703009ba8dc48e0216ab",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Focal Length (mm)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "APSCEqNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-aaf830adc23ac20d574b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Focal Length (mm)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "APSCEqNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-508b2cb5b6f98a0e120a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-2f331876cefe70a4",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+            "locator": {
+              "section": "Official STF optical features",
+              "row": "FE 100mm F2.8 STF GM OSS"
+            },
+            "conditions": {
+              "STF": true,
+              "apodization": true,
+              "autofocusMechanism": "DDSSM",
+              "sourceOptics": "APD optical element for smooth background bokeh; no numeric bokeh or exposure score.",
+              "transmissionExplanation": "T markings determine exposure from actual light transmission, unlike geometric f-number."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-a14040eaf53b3cae4292",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Focal Length (mm)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "APSCEqNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-25f2b0df7abc9acb258a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Focal Length (mm)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "APSCEqNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-d8292a5189b1d5526817",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Format"
+            },
+            "conditions": {
+              "physicalMount": "Sony E-mount"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-c07f8cb3e2090e9e218b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Format"
+            },
+            "conditions": {
+              "physicalMount": "Sony E-mount"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+          "unit": null,
+          "claimId": "claim-6496d7af8c7ad1b751f6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Minimum Focus Distance and Maximum Magnification ratio"
+            },
+            "conditions": {
+              "representativePosition": "0.57 m–1.0 m",
+              "representativeMinimumFocusM": 0.57,
+              "representativeMaximumMagnification": 0.25,
+              "focusRanges": [
+                {
+                  "position": "0.85 m–infinity",
+                  "minimumFocusM": 0.85,
+                  "maximumMagnification": 0.14
+                },
+                {
+                  "position": "0.57 m–1.0 m",
+                  "minimumFocusM": 0.57,
+                  "maximumMagnification": 0.25
+                }
+              ],
+              "selector": "macro range switching ring",
+              "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+          "unit": null,
+          "claimId": "claim-c4b311d1e5bcdd42a729",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Minimum Focus Distance and Maximum Magnification ratio"
+            },
+            "conditions": {
+              "representativePosition": "0.57 m–1.0 m",
+              "representativeMinimumFocusM": 0.57,
+              "representativeMaximumMagnification": 0.25,
+              "focusRanges": [
+                {
+                  "position": "0.85 m–infinity",
+                  "minimumFocusM": 0.85,
+                  "maximumMagnification": 0.14
+                },
+                {
+                  "position": "0.57 m–1.0 m",
+                  "minimumFocusM": 0.57,
+                  "maximumMagnification": 0.25
+                }
+              ],
+              "selector": "macro range switching ring",
+              "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.57,
+          "unit": "m",
+          "claimId": "claim-d7ec36959a6c668270cf",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-2f331876cefe70a4",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "0.57m only at 0.57m–1.0m position; 0.85m at 0.85m–infinity"
+            },
+            "conditions": {
+              "representativePosition": "0.57 m–1.0 m",
+              "representativeMinimumFocusM": 0.57,
+              "representativeMaximumMagnification": 0.25,
+              "focusRanges": [
+                {
+                  "position": "0.85 m–infinity",
+                  "minimumFocusM": 0.85,
+                  "maximumMagnification": 0.14
+                },
+                {
+                  "position": "0.57 m–1.0 m",
+                  "minimumFocusM": 0.57,
+                  "maximumMagnification": 0.25
+                }
+              ],
+              "selector": "macro range switching ring",
+              "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.57,
+          "unit": "m",
+          "claimId": "claim-8ebf78270fdd1ba4459a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Minimum Focus Distance: selector-dependent"
+            },
+            "conditions": {
+              "representativePosition": "0.57 m–1.0 m",
+              "representativeMinimumFocusM": 0.57,
+              "representativeMaximumMagnification": 0.25,
+              "focusRanges": [
+                {
+                  "position": "0.85 m–infinity",
+                  "minimumFocusM": 0.85,
+                  "maximumMagnification": 0.14
+                },
+                {
+                  "position": "0.57 m–1.0 m",
+                  "minimumFocusM": 0.57,
+                  "maximumMagnification": 0.25
+                }
+              ],
+              "selector": "macro range switching ring",
+              "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.57,
+          "unit": "m",
+          "claimId": "claim-1b3698c7d800166b66ba",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Minimum Focus Distance: selector-dependent"
+            },
+            "conditions": {
+              "representativePosition": "0.57 m–1.0 m",
+              "representativeMinimumFocusM": 0.57,
+              "representativeMaximumMagnification": 0.25,
+              "focusRanges": [
+                {
+                  "position": "0.85 m–infinity",
+                  "minimumFocusM": 0.85,
+                  "maximumMagnification": 0.14
+                },
+                {
+                  "position": "0.57 m–1.0 m",
+                  "minimumFocusM": 0.57,
+                  "maximumMagnification": 0.25
+                }
+              ],
+              "selector": "macro range switching ring",
+              "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-02d2f7d2dcd1e4b2423a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Image stabilization (SteadyShot)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "sourceText": "Optical SteadyShot",
+              "combinedBodyPerformanceNotAsserted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-9451f716fe4dd757839e",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Image stabilization (SteadyShot)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "sourceText": "Optical SteadyShot",
+              "combinedBodyPerformanceNotAsserted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 700,
+          "unit": "g",
+          "claimId": "claim-8551f1c006aafe589a38",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-34907cff5ee22ffb",
+            "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Weight"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "accessoryInclusion": "unspecified",
+              "publishedDiameterLengthMm": [
+                85.2,
+                118.1
+              ]
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 700,
+          "unit": "g",
+          "claimId": "claim-61fd7472cfe1025398ee",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8bf0a91349bdecfd",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official specifications",
+              "row": "Weight"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "accessoryInclusion": "unspecified",
+              "publishedDiameterLengthMm": [
+                85.2,
+                118.1
+              ]
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.com/electronics/support/e-mount-body-sel-lenses/sel100f28gm/specifications",
+  "documentTitle": "Sony SEL100F28GM — usa",
+  "documentVersion": null,
+  "region": "US",
+  "language": "en",
+  "accessedAt": "2026-11-20T03:39:51.813Z",
+  "evidenceScope": "Exact-model STF F-number and T-stop separated; both focus positions preserved.",
+  "evidenceExcerpt": [
+    {
+      "field": "Focal Length (mm)",
+      "value": 100,
+      "unit": "mm"
+    },
+    {
+      "field": "Maximum Aperture (F): F2.8 (T5.6)",
+      "value": 2.8,
+      "unit": null
+    },
+    {
+      "field": "Format",
+      "value": "35mm full-frame",
+      "unit": null
+    },
+    {
+      "field": "Image stabilization (SteadyShot)",
+      "value": true,
+      "unit": null
+    },
+    {
+      "field": "Filter Diameter (mm)",
+      "value": 72,
+      "unit": "mm"
+    },
+    {
+      "field": "Weight",
+      "value": 700,
+      "unit": "g"
+    },
+    {
+      "field": "Minimum Focus Distance: selector-dependent",
+      "value": 0.57,
+      "unit": "m"
+    },
+    {
+      "field": "Minimum Focus Distance and Maximum Magnification ratio",
+      "value": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-100-f28-stf-gm-oss",
+      "manufacturerModelCode": "SEL100F28GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 100mm F2.8 STF GM OSS",
+        "brand": "Sony",
+        "model": "SEL100F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 100,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Focal Length (mm)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "APSCEqNotPromoted": true
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.focal.max",
+          "evidenceRef": 0,
+          "rawValue": 100,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Focal Length (mm)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "APSCEqNotPromoted": true
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.aperture.wide",
+          "evidenceRef": 1,
+          "rawValue": 2.8,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Maximum Aperture (F): F2.8 (T5.6)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "publishedMaximum": "F2.8 (T5.6)",
+            "publishedMinimum": "F20 (T22)",
+            "maximumTransmissionTStop": 5.6,
+            "minimumTransmissionTStop": 22,
+            "minimumFNumber": 20,
+            "STF": true,
+            "apodization": true,
+            "transmissionDistinctFromFNumber": true,
+            "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.aperture.tele",
+          "evidenceRef": 1,
+          "rawValue": 2.8,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Maximum Aperture (F): F2.8 (T5.6)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "publishedMaximum": "F2.8 (T5.6)",
+            "publishedMinimum": "F20 (T22)",
+            "maximumTransmissionTStop": 5.6,
+            "minimumTransmissionTStop": 22,
+            "minimumFNumber": 20,
+            "STF": true,
+            "apodization": true,
+            "transmissionDistinctFromFNumber": true,
+            "recommendationLimitation": "Current lens brightness comparison consumes f-number only; source T-stop is not used for exposure comparison."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.formatCoverage",
+          "evidenceRef": 2,
+          "rawValue": "35mm full-frame",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Format"
+          },
+          "conditions": {
+            "physicalMount": "Sony E-mount"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.stabilization",
+          "evidenceRef": 3,
+          "rawValue": true,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Image stabilization (SteadyShot)"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "sourceText": "Optical SteadyShot",
+            "combinedBodyPerformanceNotAsserted": true
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.filterMm",
+          "evidenceRef": 4,
+          "rawValue": 72,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Filter Diameter (mm)"
+          },
+          "conditions": {},
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.weight",
+          "evidenceRef": 5,
+          "rawValue": 700,
+          "rawUnit": "g",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Weight"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "accessoryInclusion": "unspecified",
+            "publishedDiameterLengthMm": [
+              85.2,
+              118.1
+            ]
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 6,
+          "rawValue": 0.57,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Minimum Focus Distance: selector-dependent"
+          },
+          "conditions": {
+            "representativePosition": "0.57 m–1.0 m",
+            "representativeMinimumFocusM": 0.57,
+            "representativeMaximumMagnification": 0.25,
+            "focusRanges": [
+              {
+                "position": "0.85 m–infinity",
+                "minimumFocusM": 0.85,
+                "maximumMagnification": 0.14
+              },
+              {
+                "position": "0.57 m–1.0 m",
+                "minimumFocusM": 0.57,
+                "maximumMagnification": 0.25
+              }
+            ],
+            "selector": "macro range switching ring",
+            "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "evidenceRef": 7,
+          "rawValue": "0.57 m / 0.25x only at 0.57 m–1.0 m close-range position; normal 0.85 m–infinity position: 0.85 m / 0.14x",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model official specifications",
+            "row": "Minimum Focus Distance and Maximum Magnification ratio"
+          },
+          "conditions": {
+            "representativePosition": "0.57 m–1.0 m",
+            "representativeMinimumFocusM": 0.57,
+            "representativeMaximumMagnification": 0.25,
+            "focusRanges": [
+              {
+                "position": "0.85 m–infinity",
+                "minimumFocusM": 0.85,
+                "maximumMagnification": 0.14
+              },
+              {
+                "position": "0.57 m–1.0 m",
+                "minimumFocusM": 0.57,
+                "maximumMagnification": 0.25
+              }
+            ],
+            "selector": "macro range switching ring",
+            "scope": "Close-range minimum and magnification are conditional on selector position; normal range is separately preserved."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "Codex"
+        }
+      ]
+    }
+  ],
+  "contentDigest": "cf6acfdef2df4cfa350ff2c47f1f6b67d0c6f86e65279f3a66f55c85a5d29b9e",
+  "sourceId": "source-34907cff5ee22ffb"
+}
