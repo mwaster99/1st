@@ -1,5 +1,11 @@
 # Objective DB v0.4 진행 기록
 
+## Lens phase — Sony Production Batch 007 완료 — 2026-11-20
+
+특수 렌즈 10개 신규를 단일 atomic transaction으로 반영했다. Canonical **165/88/253 → 165/98/263**, Sony 현행 **68/69 완료**, STF SEL100F28GM 1개 잔여. Macro 1.4k는 공식 USA/Asia 1.4×와 대조, 시네 F2.8/T3.1 분리. Rear 필터 4개 및 SEL400F28GM 미해결 2895/2897g 무게는 UNKNOWN. 공식 raw 30개, verified fieldEvidence 95개, 기존 sealed artifact 해시 일치.
+
+Worker task10/API11, TIMEOUT1과 같은 ID 재시도1 후 전부 성공. 확인된 input11,489/output5,172/total16,661이며 timeout usage1건은 미확인. 전체523/Objective496/Sony렌즈141/브랜드246 테스트, canonical/build/node/diff 통과. 실제 already-canonicalized / canonicalMatches:true. [40항목 보고](OBJECTIVE_DB_SONY_LENS_PRODUCTION_007.md) · [재개 checkpoint](../src/data/ingestion/sony-e-lenses-production-007.json). 변경 검토·커밋 후 STF pilot과 Sony 전체 coverage audit 순서다.
+
 ## Lens phase — Sony Batch 007 사전 검토 완료 — 2026-11-04
 
 Sony Korea 공식 현행 **58/69 완료, 특수군 11개 잔여**를 재확인했다. 출시 예정 SEL814G·SEL28702와 TC 2종 별도. 신규 후보 11개 중 A 2 / B 8 / D 1이며 10개 단일 후속 거래와 SEL100F28GM STF 1개 별도 pilot을 권장한다. SEL400F28GM의 공식 2,895/2,897g 차이는 기준 확인 전 무게 UNKNOWN. 시네 SELC1635G는 공식 F2.8과 T3.1을 분리한다.

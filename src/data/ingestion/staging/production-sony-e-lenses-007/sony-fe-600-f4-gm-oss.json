@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-007",
+  "itemKey": "sony-fe-600-f4-gm-oss",
+  "manufacturerModelCode": "SEL600F40GM",
+  "productType": "lens",
+  "identityMapping": {
+    "manufacturer": "Sony",
+    "manufacturerModelCode": "SEL600F40GM",
+    "productId": "sony-fe-600-f4-gm-oss",
+    "productType": "lens",
+    "variantKey": null
+  },
+  "identityEvidence": {
+    "evidenceId": "identity-3266d6c250d1608bac90",
+    "sourceId": "source-6ac33187ba799972",
+    "evidenceRef": 2,
+    "locator": {
+      "section": "Sony official exact-model product",
+      "row": "SEL600F40GM"
+    },
+    "verification": "verified",
+    "reviewedAt": "2026-11-20",
+    "reviewer": "GPT-6.1 Sol"
+  },
+  "product": {
+    "id": "sony-fe-600-f4-gm-oss",
+    "name": "Sony FE 600mm F4 GM OSS",
+    "brand": "Sony",
+    "model": "SEL600F40GM",
+    "aliases": [],
+    "mount": "Sony E",
+    "type": "prime",
+    "specs": {
+      "aperture": {
+        "tele": 4,
+        "wide": 4
+      },
+      "filterMm": null,
+      "focal": {
+        "max": 600,
+        "min": 600
+      },
+      "formatCoverage": "full-frame",
+      "minFocusConditions": "4.5 m; focus mode unspecified",
+      "minFocusM": 4.5,
+      "stabilization": true,
+      "weight": 3040
+    }
+  },
+  "source": {
+    "sourceId": "source-6ac33187ba799972",
+    "sourceType": "manufacturer",
+    "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+    "publisher": "Sony",
+    "documentTitle": "FE 600mm F4 GM OSS — product",
+    "documentVersion": null,
+    "region": "KR",
+    "accessedAt": "2026-11-20T03:16:26.349Z",
+    "evidenceScope": "Exact-model product evidence. ",
+    "contentDigest": "9bda7ab5d84ba55afb8836b0a5c30a022f9c2965341de04739f99a192b35d973"
+  },
+  "sources": [
+    {
+      "sourceId": "source-4bc20eb30f8f512e",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+      "publisher": "Sony",
+      "documentTitle": "FE 600mm F4 GM OSS — spec",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:28.201Z",
+      "evidenceScope": "Exact-model spec evidence. ",
+      "contentDigest": "c923ffc45d57da59b49a49f19c6c604a90d3d9286a2e6a36cacd8d664e1bb57f"
+    },
+    {
+      "sourceId": "source-6ac33187ba799972",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+      "publisher": "Sony",
+      "documentTitle": "FE 600mm F4 GM OSS — product",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:26.349Z",
+      "evidenceScope": "Exact-model product evidence. ",
+      "contentDigest": "9bda7ab5d84ba55afb8836b0a5c30a022f9c2965341de04739f99a192b35d973"
+    }
+  ],
+  "claims": [
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.aperture.tele",
+      "value": 4,
+      "unit": null,
+      "rawValue": 4,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "tele",
+        "minimumSelectableAperture": "22"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-319ecfc4e38627689f71"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.aperture.wide",
+      "value": 4,
+      "unit": null,
+      "rawValue": 4,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "wide",
+        "minimumSelectableAperture": "22"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-ec4344bfb87ec7d53845"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.filterMm",
+      "value": null,
+      "unit": "mm",
+      "rawValue": null,
+      "rawUnit": null,
+      "unknown": true,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "필터 직경(MM)"
+      },
+      "conditions": {
+        "publishedAttachment": "40.5 mm drop-in; numeric front thread not established",
+        "frontFilterCandidate": null,
+        "withheldReason": "Only rear slot/drop-in diameter documented; front thread unknown.",
+        "rearFilterDiameterMm": 40.5
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-769b70d6e9af934345a4"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.focal.max",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-0bc78f850c760718075a"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.focal.min",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-12c1c63c18f185cf2012"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.focal.min",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-6ac33187ba799972",
+      "locator": {
+        "section": "Official product features",
+        "row": "FE 600mm F4 GM OSS"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "unpromotedOperations": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3.",
+        "officialProductExcerpt": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-ad0349d2ec53d1344256"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.formatCoverage",
+      "value": "full-frame",
+      "unit": null,
+      "rawValue": "35mm 풀프레임",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "포맷"
+      },
+      "conditions": {
+        "physicalMountSourceText": "소니 E-마운트"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-6da2a21843d45b287b99"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.minFocusConditions",
+      "value": "4.5 m; focus mode unspecified",
+      "unit": null,
+      "rawValue": "4.5 m; focus mode unspecified",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리: reviewed condition summary"
+      },
+      "conditions": {
+        "sourceCondition": "4.5 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.14,
+        "publishedMaximumMagnificationText": "0.14",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          163.6,
+          449
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-a75df098acc1f3f336c3"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.minFocusM",
+      "value": 4.5,
+      "unit": "m",
+      "rawValue": 4.5,
+      "rawUnit": "m",
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리"
+      },
+      "conditions": {
+        "sourceCondition": "4.5 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.14,
+        "publishedMaximumMagnificationText": "0.14",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          163.6,
+          449
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-1f4877d490778522d5f5"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.stabilization",
+      "value": true,
+      "unit": null,
+      "rawValue": true,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "손떨림 보정 (STEADYSHOT)"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "bodyIbisNotAsserted": true,
+        "sourceText": "Optical SteadyShot™"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-f57335790e8d3b43da01"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.weight",
+      "value": 3040,
+      "unit": "g",
+      "rawValue": 3040,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-4bc20eb30f8f512e",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "무게"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "includes tripod mount per Sony Korea product",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          163.6,
+          449
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-11f8f3047fb5ddaece1b"
+    },
+    {
+      "productId": "sony-fe-600-f4-gm-oss",
+      "path": "specs.weight",
+      "value": 3040,
+      "unit": "g",
+      "rawValue": 3040,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-6ac33187ba799972",
+      "locator": {
+        "section": "Official product features",
+        "row": "Official product weight and tripod condition"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "includes tripod mount per Sony Korea product",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          163.6,
+          449
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+        "sourceText": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-d3a93613b13a0b26beb4"
+    }
+  ]
+}

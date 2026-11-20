@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-007",
+  "itemKey": "sony-fe-300-f28-gm-oss",
+  "manufacturerModelCode": "SEL300F28GM",
+  "productType": "lens",
+  "identityMapping": {
+    "manufacturer": "Sony",
+    "manufacturerModelCode": "SEL300F28GM",
+    "productId": "sony-fe-300-f28-gm-oss",
+    "productType": "lens",
+    "variantKey": null
+  },
+  "identityEvidence": {
+    "evidenceId": "identity-198a81a4cf471fda7fe3",
+    "sourceId": "source-88827ce8a62a4cbe",
+    "evidenceRef": 2,
+    "locator": {
+      "section": "Sony official exact-model product",
+      "row": "SEL300F28GM"
+    },
+    "verification": "verified",
+    "reviewedAt": "2026-11-20",
+    "reviewer": "GPT-6.1 Sol"
+  },
+  "product": {
+    "id": "sony-fe-300-f28-gm-oss",
+    "name": "Sony FE 300mm F2.8 GM OSS",
+    "brand": "Sony",
+    "model": "SEL300F28GM",
+    "aliases": [],
+    "mount": "Sony E",
+    "type": "prime",
+    "specs": {
+      "aperture": {
+        "tele": 2.8,
+        "wide": 2.8
+      },
+      "filterMm": null,
+      "focal": {
+        "max": 300,
+        "min": 300
+      },
+      "formatCoverage": "full-frame",
+      "minFocusConditions": "2 m; focus mode unspecified",
+      "minFocusM": 2,
+      "stabilization": true,
+      "weight": 1470
+    }
+  },
+  "source": {
+    "sourceId": "source-88827ce8a62a4cbe",
+    "sourceType": "manufacturer",
+    "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+    "publisher": "Sony",
+    "documentTitle": "FE 300mm F2.8 GM OSS — product",
+    "documentVersion": null,
+    "region": "KR",
+    "accessedAt": "2026-11-20T03:16:24.151Z",
+    "evidenceScope": "Exact-model product evidence. ",
+    "contentDigest": "d08594ddad11f42eddac7a9d2367c053a0448cdce106ae93a6ad2cd29bca5a78"
+  },
+  "sources": [
+    {
+      "sourceId": "source-08b4ceccc7c4670d",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+      "publisher": "Sony",
+      "documentTitle": "FE 300mm F2.8 GM OSS — spec",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:27.437Z",
+      "evidenceScope": "Exact-model spec evidence. ",
+      "contentDigest": "070ed00124f27e8b7e545c0f5348befc1476b6d90ff2a3a0790f45e01fcd4428"
+    },
+    {
+      "sourceId": "source-88827ce8a62a4cbe",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+      "publisher": "Sony",
+      "documentTitle": "FE 300mm F2.8 GM OSS — product",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:24.151Z",
+      "evidenceScope": "Exact-model product evidence. ",
+      "contentDigest": "d08594ddad11f42eddac7a9d2367c053a0448cdce106ae93a6ad2cd29bca5a78"
+    }
+  ],
+  "claims": [
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.aperture.tele",
+      "value": 2.8,
+      "unit": null,
+      "rawValue": 2.8,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "tele",
+        "minimumSelectableAperture": "22"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-7f9a326885d497f74c68"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.aperture.wide",
+      "value": 2.8,
+      "unit": null,
+      "rawValue": 2.8,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "wide",
+        "minimumSelectableAperture": "22"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-9d8eb36815852386b211"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.filterMm",
+      "value": null,
+      "unit": "mm",
+      "rawValue": null,
+      "rawUnit": null,
+      "unknown": true,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "필터 직경(MM)"
+      },
+      "conditions": {
+        "publishedAttachment": "40.5 mm slot-in; numeric front thread not established",
+        "frontFilterCandidate": null,
+        "withheldReason": "Only rear slot/drop-in diameter documented; front thread unknown.",
+        "rearFilterDiameterMm": 40.5
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-dce89d6322da679c2d33"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.focal.max",
+      "value": 300,
+      "unit": "mm",
+      "rawValue": 300,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-350f442ef32001bdea3b"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.focal.min",
+      "value": 300,
+      "unit": "mm",
+      "rawValue": 300,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-d2c1cf035593f762ad25"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.focal.min",
+      "value": 300,
+      "unit": "mm",
+      "rawValue": 300,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-88827ce8a62a4cbe",
+      "locator": {
+        "section": "Official product features",
+        "row": "FE 300mm F2.8 GM OSS"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "unpromotedOperations": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)",
+        "officialProductExcerpt": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-c8eedf5221e2f05487a5"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.formatCoverage",
+      "value": "full-frame",
+      "unit": null,
+      "rawValue": "35mm 풀프레임",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "포맷"
+      },
+      "conditions": {
+        "physicalMountSourceText": "소니 E-마운트"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-3d6eeaf72d6d445f7c38"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.minFocusConditions",
+      "value": "2 m; focus mode unspecified",
+      "unit": null,
+      "rawValue": "2 m; focus mode unspecified",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리: reviewed condition summary"
+      },
+      "conditions": {
+        "sourceCondition": "2 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.16,
+        "publishedMaximumMagnificationText": "0.16",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          124,
+          265
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-916b4ddc94f1c0e51b49"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.minFocusM",
+      "value": 2,
+      "unit": "m",
+      "rawValue": 2,
+      "rawUnit": "m",
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리"
+      },
+      "conditions": {
+        "sourceCondition": "2 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.16,
+        "publishedMaximumMagnificationText": "0.16",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          124,
+          265
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-6946904a1f0d95d4cdb0"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.stabilization",
+      "value": true,
+      "unit": null,
+      "rawValue": true,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "손떨림 보정 (STEADYSHOT)"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "bodyIbisNotAsserted": true,
+        "sourceText": "Optical SteadyShot™"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-8a2d83f40615238cdfdb"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.weight",
+      "value": 1470,
+      "unit": "g",
+      "rawValue": 1470,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-08b4ceccc7c4670d",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "무게"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "excludes tripod mount per spec footnote",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          124,
+          265
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-e7ae497f6f580f7e53d0"
+    },
+    {
+      "productId": "sony-fe-300-f28-gm-oss",
+      "path": "specs.weight",
+      "value": 1470,
+      "unit": "g",
+      "rawValue": 1470,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-88827ce8a62a4cbe",
+      "locator": {
+        "section": "Official product features",
+        "row": "Official product weight and tripod condition"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "excludes tripod mount per spec footnote",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          124,
+          265
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+        "sourceText": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-8da6b3905ffa84d0b1c0"
+    }
+  ]
+}

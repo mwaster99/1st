@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+  "documentTitle": "FE 300mm F2.8 GM OSS — product",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:24.151Z",
+  "evidenceScope": "Exact-model product evidence. ",
+  "evidenceExcerpt": [
+    {
+      "field": "FE 300mm F2.8 GM OSS",
+      "value": 300,
+      "unit": "mm"
+    },
+    {
+      "field": "Official product weight and tripod condition",
+      "value": 1470,
+      "unit": "g"
+    },
+    {
+      "field": "FE 300mm F2.8 GM OSS / SEL300F28GM",
+      "value": {
+        "manufacturerModelCode": "SEL300F28GM",
+        "productType": "lens",
+        "identity": {
+          "name": "Sony FE 300mm F2.8 GM OSS",
+          "brand": "Sony",
+          "model": "SEL300F28GM",
+          "aliases": [],
+          "mount": "Sony E",
+          "type": "prime"
+        }
+      },
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-300-f28-gm-oss",
+      "manufacturerModelCode": "SEL300F28GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 300mm F2.8 GM OSS",
+        "brand": "Sony",
+        "model": "SEL300F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 300,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Official product features",
+            "row": "FE 300mm F2.8 GM OSS"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "unpromotedOperations": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)",
+            "officialProductExcerpt": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.weight",
+          "evidenceRef": 1,
+          "rawValue": 1470,
+          "rawUnit": "g",
+          "locator": {
+            "section": "Official product features",
+            "row": "Official product weight and tripod condition"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "tripodMountBasis": "excludes tripod mount per spec footnote",
+            "hoodCapsBasis": "unspecified",
+            "publishedDiameterLengthMm": [
+              124,
+              265
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+            "sourceText": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ],
+      "identityEvidence": {
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL300F28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol"
+      }
+    }
+  ],
+  "contentDigest": "d08594ddad11f42eddac7a9d2367c053a0448cdce106ae93a6ad2cd29bca5a78",
+  "sourceId": "source-88827ce8a62a4cbe"
+}

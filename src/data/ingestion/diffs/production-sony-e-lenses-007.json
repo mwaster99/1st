@@ -1,0 +1,4493 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-007",
+  "canonicalBaselineDigest": "be1d1707e2556e714d2a9b02d02863b4a7fda88e295ba1c3865db68662e2eee2",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-100-400-f45-gm-oss",
+      "productName": "Sony FE 100-400mm F4.5 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-100-400-f45-gm-oss",
+        "name": "Sony FE 100-400mm F4.5 GM OSS",
+        "brand": "Sony",
+        "model": "SEL100400MC",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "zoom",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 100,
+            "max": 400
+          },
+          "aperture": {
+            "wide": 4.5,
+            "tele": 4.5
+          },
+          "weight": 1840,
+          "stabilization": true,
+          "filterMm": 95,
+          "minFocusM": 0.64,
+          "minFocusConditions": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100400mc",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-2bf562029ee3a8c3",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-6e4ed570e3995d089887",
+          "sourceId": "source-2bf562029ee3a8c3",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-6e4ed570e3995d089887",
+        "sourceId": "source-2bf562029ee3a8c3",
+        "evidenceRef": 1,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL100400MC"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-2bf562029ee3a8c3",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100400mc",
+          "documentTitle": "FE 100-400mm F4.5 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4.5,
+          "unit": null,
+          "claimId": "claim-000b2e73a899ba71ae16",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4.5,
+          "unit": null,
+          "claimId": "claim-bf2051256053f8089bdd",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 95,
+          "unit": "mm",
+          "claimId": "claim-b890208b3186fa81fd45",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "95 mm front plus separate 40.5 mm drop-in",
+              "frontFilterCandidate": 95,
+              "frontFilterDiameterMm": 95,
+              "dropInFilterDiameterMm": 40.5
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-f6fff02f3f4656351e14",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-49908ee02a618301d510",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-2bf562029ee3a8c3",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100400mc",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 100-400mm F4.5 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 100-400mm F4.5 GM OSS / SEL100400MC\n줌 사용 시 최대 조리개는 고정 F4.5입니다. SEL20TC 및 SEL14TC 텔레컨버터 지원. 부동 초점 그룹. 드롭인 필터 홀더. 삼각대 칼라 링. 내부 줌.",
+              "officialProductExcerpt": "FE 100-400mm F4.5 GM OSS / SEL100400MC\n줌 사용 시 최대 조리개는 고정 F4.5입니다. SEL20TC 및 SEL14TC 텔레컨버터 지원. 부동 초점 그룹. 드롭인 필터 홀더. 삼각대 칼라 링. 내부 줌."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-ff8af1c991eab4ebfd4b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-1660343c8704f203a23b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+          "unit": null,
+          "claimId": "claim-8e336e08e10950199f01",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+              "nativeMaximumMagnification": 0.25,
+              "publishedMaximumMagnificationText": "0.25",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                119.8,
+                328
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.64,
+          "unit": "m",
+          "claimId": "claim-7212b4b73d4a97bdb766",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+              "nativeMaximumMagnification": 0.25,
+              "publishedMaximumMagnificationText": "0.25",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                119.8,
+                328
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-ab5d3c9cfbf3aa0dfde7",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 1840,
+          "unit": "g",
+          "claimId": "claim-18b94075550b5f3e6b36",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-5d8927933fceadd0",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "includes tripod foot per KR gallery",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                119.8,
+                328
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 1840,
+          "unit": "g",
+          "claimId": "claim-137477a723477a5a071c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b4eafe01e86575ac",
+            "url": "https://www.sony.co.kr/lenses/gallery",
+            "locator": {
+              "section": "Exact model card",
+              "row": "SEL100400MC gallery card: 1840g including tripod foot"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "includes tripod foot",
+              "officialText": "SEL100400MC. 1,840g에 불과한 전체 무게(삼각대 발 포함) 및 내부 줌."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-100-f28-macro-gm-oss",
+      "productName": "Sony FE 100mm F2.8 Macro GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-100-f28-macro-gm-oss",
+        "name": "Sony FE 100mm F2.8 Macro GM OSS",
+        "brand": "Sony",
+        "model": "SEL100M28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 100,
+            "max": 100
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": 646,
+          "stabilization": true,
+          "filterMm": 67,
+          "minFocusM": 0.26,
+          "minFocusConditions": "0.26 m minimum; AF/MF-specific distance not published in spec",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100m28gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-17cf4bfdfc886df4",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-144a847aca3b913b112b",
+          "sourceId": "source-17cf4bfdfc886df4",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-144a847aca3b913b112b",
+        "sourceId": "source-17cf4bfdfc886df4",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL100M28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-17cf4bfdfc886df4",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100m28gm",
+          "documentTitle": "FE 100mm F2.8 Macro GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-0f7d9850dde031ad3764",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-44d46988dbf973283100",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 67,
+          "unit": "mm",
+          "claimId": "claim-0fc3cb336907c0d552a1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "67 mm front",
+              "frontFilterCandidate": 67
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-599eea6d993f89168229",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-d2fad93f1edfb93f8af2",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-17cf4bfdfc886df4",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100m28gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 100mm F2.8 Macro GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환.",
+              "officialProductExcerpt": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-26a000f8fc254b695df1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4b6f5a73a079c82d",
+            "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/detail.php?area=CA&lang=en&value1=ILCE-5100&value2=SEL100M28GM",
+            "locator": {
+              "section": "Sony exact lens/body compatibility",
+              "row": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM"
+            },
+            "conditions": {
+              "bodySpecific": true,
+              "officialRestrictions": "ILCE-5100 + SEL100M28GM. SEL14TC/SEL20TC: camera may be out of focus in Continuous AF; Exif lens-name focal/aperture display can be incorrect; camera firmware Ver. 3.10 or later changes the naming display.",
+              "teleconverterConfiguredFocalNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 100,
+          "unit": "mm",
+          "claimId": "claim-5084c2586a7863e07917",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-4f0c9684ad5b1a96a6c0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.26 m minimum; AF/MF-specific distance not published in spec",
+          "unit": null,
+          "claimId": "claim-2a810b8f23257953a7f2",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "0.26 m minimum; AF/MF-specific distance not published in spec",
+              "nativeMaximumMagnification": null,
+              "publishedMaximumMagnificationText": "1.4k",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                81.4,
+                147.9
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "malformedMagnificationNotParsed": true,
+              "macroCrossCheckSources": [
+                "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+                "https://www.sony-asia.com/electronics/camera-lenses/sel100m28gm/specifications"
+              ]
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.26,
+          "unit": "m",
+          "claimId": "claim-8425f7ceeca8fe7ddeb0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-17cf4bfdfc886df4",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100m28gm",
+            "locator": {
+              "section": "Official macro product features",
+              "row": "0.26m and native 1.4x versus SEL20TC 2.8x"
+            },
+            "conditions": {
+              "nativeMaximumMagnification": 1.4,
+              "withSEL20TCMaximumMagnification": 2.8,
+              "focusMechanism": "floating",
+              "focusLimiter": true,
+              "focusModes": [
+                "AF/MF",
+                "Full MF"
+              ],
+              "sourceText": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.26,
+          "unit": "m",
+          "claimId": "claim-3353649f0c9f415895e9",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-8754ca2fb55f812f",
+            "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Sony official regional specification",
+              "row": "Minimum focus distance and maximum magnification ratio (X)"
+            },
+            "conditions": {
+              "nativeMaximumMagnification": 1.4,
+              "officialMagnificationText": "1.4",
+              "crossChecksKoreaMalformedText": "1.4k",
+              "notConvertedFromKilo": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.26,
+          "unit": "m",
+          "claimId": "claim-00b986e8a31e2f4e8d37",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "0.26 m minimum; AF/MF-specific distance not published in spec",
+              "nativeMaximumMagnification": null,
+              "publishedMaximumMagnificationText": "1.4k",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                81.4,
+                147.9
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "malformedMagnificationNotParsed": true,
+              "macroCrossCheckSources": [
+                "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+                "https://www.sony-asia.com/electronics/camera-lenses/sel100m28gm/specifications"
+              ]
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.26,
+          "unit": "m",
+          "claimId": "claim-e824371d4dde6b0c7604",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-f70b6ef379ab94a8",
+            "url": "https://www.sony-asia.com/electronics/camera-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Sony official regional specification",
+              "row": "Minimum focus distance and maximum magnification ratio (X)"
+            },
+            "conditions": {
+              "nativeMaximumMagnification": 1.4,
+              "officialMagnificationText": "1.4",
+              "crossChecksKoreaMalformedText": "1.4k",
+              "notConvertedFromKilo": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-be805e9df545f6160262",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 646,
+          "unit": "g",
+          "claimId": "claim-e7fb4c238d1333f929a7",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-c102b58e5f148233",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100m28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "hood/cap inclusion unspecified",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                81.4,
+                147.9
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-300-f28-gm-oss",
+      "productName": "Sony FE 300mm F2.8 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-300-f28-gm-oss",
+        "name": "Sony FE 300mm F2.8 GM OSS",
+        "brand": "Sony",
+        "model": "SEL300F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 300,
+            "max": 300
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": 1470,
+          "stabilization": true,
+          "filterMm": null,
+          "minFocusM": 2,
+          "minFocusConditions": "2 m; focus mode unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-88827ce8a62a4cbe",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-198a81a4cf471fda7fe3",
+          "sourceId": "source-88827ce8a62a4cbe",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-198a81a4cf471fda7fe3",
+        "sourceId": "source-88827ce8a62a4cbe",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL300F28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-88827ce8a62a4cbe",
+          "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+          "documentTitle": "FE 300mm F2.8 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-7f9a326885d497f74c68",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-9d8eb36815852386b211",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "mm",
+          "claimId": "claim-dce89d6322da679c2d33",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "40.5 mm slot-in; numeric front thread not established",
+              "frontFilterCandidate": null,
+              "withheldReason": "Only rear slot/drop-in diameter documented; front thread unknown.",
+              "rearFilterDiameterMm": 40.5
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 300,
+          "unit": "mm",
+          "claimId": "claim-350f442ef32001bdea3b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 300,
+          "unit": "mm",
+          "claimId": "claim-d2c1cf035593f762ad25",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 300,
+          "unit": "mm",
+          "claimId": "claim-c8eedf5221e2f05487a5",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-88827ce8a62a4cbe",
+            "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 300mm F2.8 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)",
+              "officialProductExcerpt": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-3d6eeaf72d6d445f7c38",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "2 m; focus mode unspecified",
+          "unit": null,
+          "claimId": "claim-916b4ddc94f1c0e51b49",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "2 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.16,
+              "publishedMaximumMagnificationText": "0.16",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                124,
+                265
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2,
+          "unit": "m",
+          "claimId": "claim-6946904a1f0d95d4cdb0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "2 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.16,
+              "publishedMaximumMagnificationText": "0.16",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                124,
+                265
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-8a2d83f40615238cdfdb",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 1470,
+          "unit": "g",
+          "claimId": "claim-e7ae497f6f580f7e53d0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-08b4ceccc7c4670d",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel300f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes tripod mount per spec footnote",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                124,
+                265
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 1470,
+          "unit": "g",
+          "claimId": "claim-8da6b3905ffa84d0b1c0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-88827ce8a62a4cbe",
+            "url": "https://www.sony.co.kr/lenses/products/sel300f28gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "Official product weight and tripod condition"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes tripod mount per spec footnote",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                124,
+                265
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "sourceText": "FE 300mm F2.8 GM OSS / SEL300F28GM\n1,470g에 불과한 다목적 렌즈에 담아냈습니다. (삼각대 마운트 제외)"
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-c-16-35-t31-g",
+      "productName": "Sony FE C 16-35mm T3.1",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-c-16-35-t31-g",
+        "name": "Sony FE C 16-35mm T3.1",
+        "brand": "Sony",
+        "model": "SELC1635G",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "zoom",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 16,
+            "max": 35
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": 1390,
+          "stabilization": false,
+          "filterMm": null,
+          "minFocusM": 0.28,
+          "minFocusConditions": "0.28 m; AF/MF and W/T not specified in numeric row",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/selc1635g",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-bc6a6ea6ac1ef228",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-f96b95b141a95b02114a",
+          "sourceId": "source-bc6a6ea6ac1ef228",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-f96b95b141a95b02114a",
+        "sourceId": "source-bc6a6ea6ac1ef228",
+        "evidenceRef": 1,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SELC1635G"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-bc6a6ea6ac1ef228",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/selc1635g",
+          "documentTitle": "FE C 16-35mm T3.1 — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-f98ac59b0bae7452ebf4",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "T25（F22）",
+              "publishedText": "T3.1（F2.8）",
+              "maximumTransmissionTStop": 3.1,
+              "minimumTransmissionTStop": 25,
+              "minimumFNumber": 22,
+              "transmissionDistinctFromFNumber": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-50abecaa3270833e5753",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "T25（F22）",
+              "publishedText": "T3.1（F2.8）",
+              "maximumTransmissionTStop": 3.1,
+              "minimumTransmissionTStop": 25,
+              "minimumFNumber": 22,
+              "transmissionDistinctFromFNumber": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "mm",
+          "claimId": "claim-5dbf47a75215dd55099a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "KR spec dash; Sony Pro 114 mm is mechanical front diameter",
+              "frontFilterCandidate": null,
+              "withheldReason": "No filter thread in Sony spec; mechanical front diameter is not thread size.",
+              "rearFilterDiameterMm": null
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 35,
+          "unit": "mm",
+          "claimId": "claim-8379836d3c3541c76a5f",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": false,
+                "SEL20TC": false,
+                "sourceStatus": "Sony table uses dash; model is absent from both Sony TC compatibility lists.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 16,
+          "unit": "mm",
+          "claimId": "claim-68dc5d6cdf34f7379922",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4566dc7bcb7f7b2f",
+            "url": "https://pro.sony/en_GB/products/camera-lenses/selc1635g",
+            "locator": {
+              "section": "Sony Pro specification",
+              "row": "FE C 16-35mm T3.1"
+            },
+            "conditions": {
+              "frontMechanicalDiameterMm": 114,
+              "filterThreadUnconfirmed": true,
+              "publishedDimensionsMm": [
+                118.4,
+                146.6
+              ],
+              "weightText": "TBD",
+              "sourceText": "Front diameter 114; Weight (g): TBD; Dimensions Diameter x Length: 118.4 x 146.6 mm. This is front diameter, not a published filter thread."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 16,
+          "unit": "mm",
+          "claimId": "claim-cb8e2ab1a6bb502b63a1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": false,
+                "SEL20TC": false,
+                "sourceStatus": "Sony table uses dash; model is absent from both Sony TC compatibility lists.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 16,
+          "unit": "mm",
+          "claimId": "claim-299cd23b597bb98d2f16",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-bc6a6ea6ac1ef228",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/selc1635g",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE C 16-35mm T3.1"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE C 16-35mm T3.1 / SELC1635G\n일정한 T3.1(F2.8) 밝은 조리개. 부동 초점 메커니즘. 탈착식 서보 줌 유닛. 줌 시스템: 수동 및 파워 모두.",
+              "officialProductExcerpt": "FE C 16-35mm T3.1 / SELC1635G\n일정한 T3.1(F2.8) 밝은 조리개. 부동 초점 메커니즘. 탈착식 서보 줌 유닛. 줌 시스템: 수동 및 파워 모두."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-0cf394ad74e9a86f20e6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.28 m; AF/MF and W/T not specified in numeric row",
+          "unit": null,
+          "claimId": "claim-828f9ce34cdf08b0237a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "0.28 m; AF/MF and W/T not specified in numeric row",
+              "nativeMaximumMagnification": 0.19,
+              "publishedMaximumMagnificationText": "0.19",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                118.5,
+                147
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.28,
+          "unit": "m",
+          "claimId": "claim-f7589c8bc7f59e5fbc68",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "0.28 m; AF/MF and W/T not specified in numeric row",
+              "nativeMaximumMagnification": 0.19,
+              "publishedMaximumMagnificationText": "0.19",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                118.5,
+                147
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": false,
+          "unit": null,
+          "claimId": "claim-8be6279918a0ae18a305",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "- (바디 통합)"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 1390,
+          "unit": "g",
+          "claimId": "claim-a005fb2a57168401a71d",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b710ecbf93adb49e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/selc1635g/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "Sony KR published value; servo/hood/cap inclusion unresolved",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                118.5,
+                147
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-600-f4-gm-oss",
+      "productName": "Sony FE 600mm F4 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-600-f4-gm-oss",
+        "name": "Sony FE 600mm F4 GM OSS",
+        "brand": "Sony",
+        "model": "SEL600F40GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 600,
+            "max": 600
+          },
+          "aperture": {
+            "wide": 4,
+            "tele": 4
+          },
+          "weight": 3040,
+          "stabilization": true,
+          "filterMm": null,
+          "minFocusM": 4.5,
+          "minFocusConditions": "4.5 m; focus mode unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-6ac33187ba799972",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-3266d6c250d1608bac90",
+          "sourceId": "source-6ac33187ba799972",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-3266d6c250d1608bac90",
+        "sourceId": "source-6ac33187ba799972",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL600F40GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-6ac33187ba799972",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+          "documentTitle": "FE 600mm F4 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4,
+          "unit": null,
+          "claimId": "claim-319ecfc4e38627689f71",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4,
+          "unit": null,
+          "claimId": "claim-ec4344bfb87ec7d53845",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "mm",
+          "claimId": "claim-769b70d6e9af934345a4",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "40.5 mm drop-in; numeric front thread not established",
+              "frontFilterCandidate": null,
+              "withheldReason": "Only rear slot/drop-in diameter documented; front thread unknown.",
+              "rearFilterDiameterMm": 40.5
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-0bc78f850c760718075a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-12c1c63c18f185cf2012",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-ad0349d2ec53d1344256",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-6ac33187ba799972",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 600mm F4 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3.",
+              "officialProductExcerpt": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-6da2a21843d45b287b99",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "4.5 m; focus mode unspecified",
+          "unit": null,
+          "claimId": "claim-a75df098acc1f3f336c3",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "4.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.14,
+              "publishedMaximumMagnificationText": "0.14",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                163.6,
+                449
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4.5,
+          "unit": "m",
+          "claimId": "claim-1f4877d490778522d5f5",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "4.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.14,
+              "publishedMaximumMagnificationText": "0.14",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                163.6,
+                449
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-f57335790e8d3b43da01",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 3040,
+          "unit": "g",
+          "claimId": "claim-11f8f3047fb5ddaece1b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-4bc20eb30f8f512e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f40gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "includes tripod mount per Sony Korea product",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                163.6,
+                449
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 3040,
+          "unit": "g",
+          "claimId": "claim-d3a93613b13a0b26beb4",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-6ac33187ba799972",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel600f40gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "Official product weight and tripod condition"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "includes tripod mount per Sony Korea product",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                163.6,
+                449
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "sourceText": "FE 600mm F4 GM OSS / SEL600F40GM\n삼각대 마운트를 포함하여 3,040g. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터에 허용되는 최대 조리개는 각각 F5.6 및 F8입니다. 모드 2 패닝 촬영과 모드 3."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-400-f28-gm-oss",
+      "productName": "Sony FE 400mm F2.8 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-400-f28-gm-oss",
+        "name": "Sony FE 400mm F2.8 GM OSS",
+        "brand": "Sony",
+        "model": "SEL400F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 400,
+            "max": 400
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": null,
+          "stabilization": true,
+          "filterMm": null,
+          "minFocusM": 2.7,
+          "minFocusConditions": "2.7 m; focus mode unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel400f28gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-24f3d8f549c95e25",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-30cd7236168cf566e282",
+          "sourceId": "source-24f3d8f549c95e25",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-30cd7236168cf566e282",
+        "sourceId": "source-24f3d8f549c95e25",
+        "evidenceRef": 1,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL400F28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-24f3d8f549c95e25",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel400f28gm",
+          "documentTitle": "FE 400mm F2.8 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-63908b293a57798e4dc8",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-4d1490cdcde48e5ab9d2",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "mm",
+          "claimId": "claim-cf6db281a9d5c4a0421c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "40.5 mm slot-in; numeric front thread not established",
+              "frontFilterCandidate": null,
+              "withheldReason": "Only rear slot/drop-in diameter documented; front thread unknown.",
+              "rearFilterDiameterMm": 40.5
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-25d1c7d03d6c21b0c4ea",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-ecca0ae61a416a6bcf12",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-01c2eeb9ef4b0c4f",
+            "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model official record",
+              "row": "SEL400F28GM FE 400mm F2.8 GM OSS"
+            },
+            "conditions": {
+              "documentaryWeightConflict": {
+                "lensOnly": true,
+                "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+                "hoodCapsBasis": "unspecified",
+                "publishedDiameterLengthMm": [
+                  158.1,
+                  359
+                ],
+                "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+                "withheld": true,
+                "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+                "documentaryWeights": [
+                  {
+                    "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                    "observedGrams": 2895,
+                    "publicationDate": null,
+                    "accessedAt": "2026-11-20T03:16:39.839Z"
+                  },
+                  {
+                    "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                    "observedGrams": 2897,
+                    "publicationDate": "2018-09-05",
+                    "accessedAt": "2026-11-20T03:16:56.596Z"
+                  },
+                  {
+                    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                    "observedGrams": 2895,
+                    "publicationDate": null,
+                    "accessedAt": "2026-11-20T03:16:59.218Z"
+                  }
+                ],
+                "noAveraging": true
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-59cced9cafdf4b188c58",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-24f3d8f549c95e25",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel400f28gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 400mm F2.8 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 400mm F2.8 GM OSS / SEL400F28GM\n2,895g에 불과한 놀랍도록 가벼운 무게. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터가 있는 최대 구경은 각각 F4 및 F5.6.",
+              "officialProductExcerpt": "FE 400mm F2.8 GM OSS / SEL400F28GM\n2,895g에 불과한 놀랍도록 가벼운 무게. 드롭인 필터 홀더. 1.4x 및 2.0x 텔레컨버터가 있는 최대 구경은 각각 F4 및 F5.6."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-d6239a4236ffa1e02305",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-719a45d8f1b646ae",
+            "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+            "locator": {
+              "section": "Exact-model official record",
+              "row": "SEL400F28GM FE 400mm F2.8 GM OSS"
+            },
+            "conditions": {
+              "documentaryWeightConflict": {
+                "lensOnly": true,
+                "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+                "hoodCapsBasis": "unspecified",
+                "publishedDiameterLengthMm": [
+                  158.1,
+                  359
+                ],
+                "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+                "withheld": true,
+                "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+                "documentaryWeights": [
+                  {
+                    "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                    "observedGrams": 2895,
+                    "publicationDate": null,
+                    "accessedAt": "2026-11-20T03:16:39.839Z"
+                  },
+                  {
+                    "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                    "observedGrams": 2897,
+                    "publicationDate": "2018-09-05",
+                    "accessedAt": "2026-11-20T03:16:56.596Z"
+                  },
+                  {
+                    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                    "observedGrams": 2895,
+                    "publicationDate": null,
+                    "accessedAt": "2026-11-20T03:16:59.218Z"
+                  }
+                ],
+                "noAveraging": true
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-d21e0a15a833b19c29bc",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-30313745c21570d76426",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "2.7 m; focus mode unspecified",
+          "unit": null,
+          "claimId": "claim-1680b2cfb5a9cba5f6c8",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "2.7 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.16,
+              "publishedMaximumMagnificationText": "0.16",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.7,
+          "unit": "m",
+          "claimId": "claim-6c3c076f9a79e352d124",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "2.7 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.16,
+              "publishedMaximumMagnificationText": "0.16",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-1df4809205b1fca2ec85",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "g",
+          "claimId": "claim-df8bf0fdd636a61617e3",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-01c2eeb9ef4b0c4f",
+            "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "Official weight observation withheld after conflict review"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "withheld": true,
+              "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+              "documentaryWeights": [
+                {
+                  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:39.839Z"
+                },
+                {
+                  "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                  "observedGrams": 2897,
+                  "publicationDate": "2018-09-05",
+                  "accessedAt": "2026-11-20T03:16:56.596Z"
+                },
+                {
+                  "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:59.218Z"
+                }
+              ],
+              "noAveraging": true,
+              "sourceObservedGrams": 2895,
+              "sourcePublicationDate": null,
+              "sourceText": "WEIGHT: 102.2 oz (2,895 g). No statement resolving difference from 2018 Korea release."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "g",
+          "claimId": "claim-bdfaaba854099774c9f9",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-719a45d8f1b646ae",
+            "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "Official weight observation withheld after conflict review"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "withheld": true,
+              "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+              "documentaryWeights": [
+                {
+                  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:39.839Z"
+                },
+                {
+                  "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                  "observedGrams": 2897,
+                  "publicationDate": "2018-09-05",
+                  "accessedAt": "2026-11-20T03:16:56.596Z"
+                },
+                {
+                  "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:59.218Z"
+                }
+              ],
+              "noAveraging": true,
+              "sourceObservedGrams": 2897,
+              "sourcePublicationDate": "2018-09-05",
+              "sourceText": "2018-09-05. SEL400F28GM. 동급 렌즈 대비 가장 가벼운 2,897g의 무게. Footnote 2 identifies 35mm full-frame 400mm F2.8 class, Sony survey June 2018; tripod inclusion and specification revision not stated."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": null,
+          "unit": "g",
+          "claimId": "claim-2d9b6683201016abb97a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d76005b26eb26e31",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "withheld": true,
+              "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+              "documentaryWeights": [
+                {
+                  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:39.839Z"
+                },
+                {
+                  "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                  "observedGrams": 2897,
+                  "publicationDate": "2018-09-05",
+                  "accessedAt": "2026-11-20T03:16:56.596Z"
+                },
+                {
+                  "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:59.218Z"
+                }
+              ],
+              "noAveraging": true
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-e-aps-c-30-f35-macro",
+      "productName": "Sony E 30mm F3.5 매크로",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-e-aps-c-30-f35-macro",
+        "name": "Sony E 30mm F3.5 매크로",
+        "brand": "Sony",
+        "model": "SEL30M35",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 30,
+            "max": 30
+          },
+          "aperture": {
+            "wide": 3.5,
+            "tele": 3.5
+          },
+          "weight": 138,
+          "stabilization": false,
+          "filterMm": 49,
+          "minFocusM": 0.095,
+          "minFocusConditions": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+          "formatCoverage": "APS-C"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-15793f81be16f3bc",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-2703d2ef79d32ee6a163",
+          "sourceId": "source-15793f81be16f3bc",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-2703d2ef79d32ee6a163",
+        "sourceId": "source-15793f81be16f3bc",
+        "evidenceRef": 1,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL30M35"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-15793f81be16f3bc",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35",
+          "documentTitle": "E 30mm F3.5 매크로 — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 3.5,
+          "unit": null,
+          "claimId": "claim-bb99c5cb392f3df182de",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 3.5,
+          "unit": null,
+          "claimId": "claim-5337715d154f2b71f6f6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "22"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 49,
+          "unit": "mm",
+          "claimId": "claim-7340a89fb5052534d4c0",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "49 mm official filter diameter",
+              "frontFilterCandidate": 49
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 30,
+          "unit": "mm",
+          "claimId": "claim-700aefa5ee054101187c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": null,
+                "SEL20TC": null,
+                "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 30,
+          "unit": "mm",
+          "claimId": "claim-ce98ec948af545dbcef6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-15793f81be16f3bc",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35",
+            "locator": {
+              "section": "Official product features",
+              "row": "E 30mm F3.5 매크로"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "E 30mm F3.5 매크로 / SEL30M35\n작고 가벼운 트루 1:1 매크로 렌즈로 최소 작동 거리가 2.4cm에 불과합니다.",
+              "officialProductExcerpt": "E 30mm F3.5 매크로 / SEL30M35\n작고 가벼운 트루 1:1 매크로 렌즈로 최소 작동 거리가 2.4cm에 불과합니다."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 30,
+          "unit": "mm",
+          "claimId": "claim-f21d7dbf83363d2eb81c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": null,
+                "SEL20TC": null,
+                "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "APS-C",
+          "unit": null,
+          "claimId": "claim-2fff1571744ca3782e39",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+          "unit": null,
+          "claimId": "claim-d30869d69a3b9441ec34",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+              "nativeMaximumMagnification": 1,
+              "publishedMaximumMagnificationText": "1",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                62,
+                55.5
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "minimumWorkingDistanceM": 0.024,
+              "workingDistanceReference": "Lens front to subject; distinct from 0.095m focusing distance.",
+              "workingDistanceSource": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.095,
+          "unit": "m",
+          "claimId": "claim-af908f04b08007a57f66",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+              "nativeMaximumMagnification": 1,
+              "publishedMaximumMagnificationText": "1",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                62,
+                55.5
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "minimumWorkingDistanceM": 0.024,
+              "workingDistanceReference": "Lens front to subject; distinct from 0.095m focusing distance.",
+              "workingDistanceSource": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": false,
+          "unit": null,
+          "claimId": "claim-ac18f935bb15fed270c4",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-36d5813d7a3060c2",
+            "url": "https://electronics.sony.com/imaging/lenses/aps-c-e-mount/p/sel30m35",
+            "locator": {
+              "section": "Sony Electronics model FAQ",
+              "row": "Does the E 30mm F3.5 Macro have optical image stabilization?"
+            },
+            "conditions": {
+              "sourceText": "No, this lens does not include optical image stabilization. Minimum working distance from lens front 0.94 in; minimum focusing distance 3.74 in.",
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 138,
+          "unit": "g",
+          "claimId": "claim-5ef70ad2e127e6785005",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-cfda6fd2ba17098e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "hood/cap inclusion unspecified",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                62,
+                55.5
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-50-f28-macro",
+      "productName": "Sony FE 50mm F2.8 매크로",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-50-f28-macro",
+        "name": "Sony FE 50mm F2.8 매크로",
+        "brand": "Sony",
+        "model": "SEL50M28",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 50,
+            "max": 50
+          },
+          "aperture": {
+            "wide": 2.8,
+            "tele": 2.8
+          },
+          "weight": 236,
+          "stabilization": false,
+          "filterMm": 55,
+          "minFocusM": 0.16,
+          "minFocusConditions": "0.16 m at 1:1; AF/MF-specific minima unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel50m28",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-d7817f3dea881e31",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-453d963e55c732164bf8",
+          "sourceId": "source-d7817f3dea881e31",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-453d963e55c732164bf8",
+        "sourceId": "source-d7817f3dea881e31",
+        "evidenceRef": 1,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL50M28"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-d7817f3dea881e31",
+          "url": "https://www.sony.co.kr/electronics/camera-lenses/sel50m28",
+          "documentTitle": "FE 50mm F2.8 매크로 — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-59fdcd8b995945688638",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "16"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.8,
+          "unit": null,
+          "claimId": "claim-6bc3f8f1ca90cef889e7",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "16"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 55,
+          "unit": "mm",
+          "claimId": "claim-92e9ee82253a13b189b2",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "55 mm front",
+              "frontFilterCandidate": 55
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 50,
+          "unit": "mm",
+          "claimId": "claim-de1ca82017b84524fa1c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": null,
+                "SEL20TC": null,
+                "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 50,
+          "unit": "mm",
+          "claimId": "claim-a4addde4bdbb0d98c135",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": null,
+                "SEL20TC": null,
+                "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 50,
+          "unit": "mm",
+          "claimId": "claim-a343ad0572e700c0ecc1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-d7817f3dea881e31",
+            "url": "https://www.sony.co.kr/electronics/camera-lenses/sel50m28",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 50mm F2.8 매크로"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 50mm F2.8 매크로 / SEL50M28\n풀프레임 센서용. 16cm 거리에서 초점을 맞춰 1:1 매크로 촬영이 가능합니다.",
+              "officialProductExcerpt": "FE 50mm F2.8 매크로 / SEL50M28\n풀프레임 센서용. 16cm 거리에서 초점을 맞춰 1:1 매크로 촬영이 가능합니다."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-9c97985ea314eba18b0a",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "0.16 m at 1:1; AF/MF-specific minima unspecified",
+          "unit": null,
+          "claimId": "claim-7fb9f259aec98cd73fcd",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "0.16 m at 1:1; AF/MF-specific minima unspecified",
+              "nativeMaximumMagnification": 1,
+              "publishedMaximumMagnificationText": "1",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                70.8,
+                71
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 0.16,
+          "unit": "m",
+          "claimId": "claim-4ba6df25f811bbcf306c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "0.16 m at 1:1; AF/MF-specific minima unspecified",
+              "nativeMaximumMagnification": 1,
+              "publishedMaximumMagnificationText": "1",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                70.8,
+                71
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": false,
+          "unit": null,
+          "claimId": "claim-dbc8c8fc8b2280571ab6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "- (바디 통합)"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 236,
+          "unit": "g",
+          "claimId": "claim-7e2215e65fece801b27e",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-3798f2b2c6485a3e",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel50m28/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "hood/cap inclusion unspecified",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                70.8,
+                71
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-400-f45-gm-oss",
+      "productName": "Sony FE 400 mm F4.5 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-400-f45-gm-oss",
+        "name": "Sony FE 400 mm F4.5 GM OSS",
+        "brand": "Sony",
+        "model": "SEL400F45GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 400,
+            "max": 400
+          },
+          "aperture": {
+            "wide": 4.5,
+            "tele": 4.5
+          },
+          "weight": 994,
+          "stabilization": true,
+          "filterMm": 95,
+          "minFocusM": 2.5,
+          "minFocusConditions": "2.5 m; focus mode unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel400f45gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-240a5e634f0e650e",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-e5653c15950fe1a09fdb",
+          "sourceId": "source-240a5e634f0e650e",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-e5653c15950fe1a09fdb",
+        "sourceId": "source-240a5e634f0e650e",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL400F45GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-240a5e634f0e650e",
+          "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel400f45gm",
+          "documentTitle": "FE 400 mm F4.5 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4.5,
+          "unit": null,
+          "claimId": "claim-65feb536b70854721d6f",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 4.5,
+          "unit": null,
+          "claimId": "claim-4c05cae8c2f43fa1122b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 95,
+          "unit": "mm",
+          "claimId": "claim-d91dc3f2420da6f8c4aa",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "95 mm front",
+              "frontFilterCandidate": 95
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-2770bc11bbec42728397",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-ac4948ab983e9bac1617",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-06a925cb811ff525",
+            "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/detail.php?area=us&lang=en&value1=ILCE-6300&value2=SEL400F45GM",
+            "locator": {
+              "section": "Sony exact lens/body compatibility",
+              "row": "FE 400 mm F4.5 GM OSS / SEL400F45GM"
+            },
+            "conditions": {
+              "bodySpecific": true,
+              "officialRestrictions": "ILCE-6300 + SEL400F45GM + SEL20TC: Aperture values over 64 in the Exposure Setting Guide will not be displayed correctly.",
+              "teleconverterConfiguredFocalNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-051da3c086ff87a8bd91",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-240a5e634f0e650e",
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel400f45gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 400 mm F4.5 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 400 mm F4.5 GM OSS / SEL400F45GM\n994g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 800mm까지 확장할 수 있습니다.",
+              "officialProductExcerpt": "FE 400 mm F4.5 GM OSS / SEL400F45GM\n994g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 800mm까지 확장할 수 있습니다."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 400,
+          "unit": "mm",
+          "claimId": "claim-de9415ddf1df061183a3",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-b2a76de359f782235669",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "2.5 m; focus mode unspecified",
+          "unit": null,
+          "claimId": "claim-19880b3ee4a550218c10",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "2.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.18,
+              "publishedMaximumMagnificationText": "0.18",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                108,
+                242
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.5,
+          "unit": "m",
+          "claimId": "claim-f664e4c541e1188d190e",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "2.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.18,
+              "publishedMaximumMagnificationText": "0.18",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                108,
+                242
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-758b12258e124b2cda59",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 994,
+          "unit": "g",
+          "claimId": "claim-5dfde7c0d9b5a79147c1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-240a5e634f0e650e",
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel400f45gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "Official product weight and tripod condition"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes detachable tripod foot",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                108,
+                242
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "sourceText": "FE 400 mm F4.5 GM OSS / SEL400F45GM\n994g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 800mm까지 확장할 수 있습니다."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 994,
+          "unit": "g",
+          "claimId": "claim-036a19ef7c460d856df4",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-b06f4ecccef3c8f2",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes detachable tripod foot",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                108,
+                242
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "batchId": "production-sony-e-lenses-007",
+      "productId": "sony-fe-600-f63-gm-oss",
+      "productName": "Sony FE 600mm F6.3 GM OSS",
+      "productType": "lens",
+      "operation": "new-product",
+      "incomingProduct": {
+        "id": "sony-fe-600-f63-gm-oss",
+        "name": "Sony FE 600mm F6.3 GM OSS",
+        "brand": "Sony",
+        "model": "SEL600F63GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime",
+        "price": {
+          "new": {
+            "value": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          },
+          "used": {
+            "low": null,
+            "typical": null,
+            "high": null,
+            "currency": "KRW",
+            "asOf": null,
+            "sourceType": "unknown",
+            "sourceUrl": null
+          }
+        },
+        "specs": {
+          "focal": {
+            "min": 600,
+            "max": 600
+          },
+          "aperture": {
+            "wide": 6.3,
+            "tele": 6.3
+          },
+          "weight": 995,
+          "stabilization": true,
+          "filterMm": 95,
+          "minFocusM": 2.5,
+          "minFocusConditions": "2.5 m; focus mode unspecified",
+          "formatCoverage": "full-frame"
+        },
+        "sources": [
+          {
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+            "type": "manufacturer",
+            "accessedOn": "2026-11-20",
+            "fields": [
+              "identity"
+            ],
+            "note": "Identity evidence retained in ingestion transaction archive",
+            "sourceId": "source-fa9ef7b48b28fd45",
+            "documentVersion": null
+          }
+        ],
+        "identityEvidence": {
+          "verification": "verified",
+          "evidenceId": "identity-3ea9399ae9b55d945325",
+          "sourceId": "source-fa9ef7b48b28fd45",
+          "checkedAt": "2026-11-20"
+        },
+        "legacyFields": []
+      },
+      "identityEvidence": {
+        "evidenceId": "identity-3ea9399ae9b55d945325",
+        "sourceId": "source-fa9ef7b48b28fd45",
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL600F63GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol",
+        "source": {
+          "sourceId": "source-fa9ef7b48b28fd45",
+          "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+          "documentTitle": "FE 600mm F6.3 GM OSS — product",
+          "documentVersion": null
+        }
+      },
+      "canonicalProductDigest": null,
+      "status": "review-required",
+      "changes": [
+        {
+          "path": "specs.aperture.tele",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 6.3,
+          "unit": null,
+          "claimId": "claim-8cdd3b88337a0cb725c2",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "tele",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.aperture.wide",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 6.3,
+          "unit": null,
+          "claimId": "claim-517f19aba251c1343ffb",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최대 구경 (F)"
+            },
+            "conditions": {
+              "apertureBasis": "geometric-f-number",
+              "endpoint": "wide",
+              "minimumSelectableAperture": "32"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.filterMm",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 95,
+          "unit": "mm",
+          "claimId": "claim-7e8953c061858422e334",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "필터 직경(MM)"
+            },
+            "conditions": {
+              "publishedAttachment": "95 mm front",
+              "frontFilterCandidate": 95
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.max",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-41dab3d981872c089f70",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-c865b559dbfdda6b837e",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-2ad69feda6c67790",
+            "url": "https://support.d-imaging.sony.co.jp/www/cscs/lens_body/detail.php?area=gb&lang=en&prdct_name=SEL600F63GM&rel_prdct_name=ILCE-9",
+            "locator": {
+              "section": "Sony exact lens/body compatibility",
+              "row": "FE 600mm F6.3 GM OSS / SEL600F63GM"
+            },
+            "conditions": {
+              "bodySpecific": true,
+              "officialRestrictions": "SEL600F63GM + ILCE-9: Camera firmware Ver.3.00 enables MODE3, aperture drive in AF, and APS-C S35/Full Frm Sel. function ring. With SEL20TC, focal plane phase detection AF operates with camera system software version 5.00 or later.",
+              "teleconverterConfiguredFocalNotPromoted": true
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-ef661e4026164279cdfb",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "초점 거리(MM)"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "teleconverterExcluded": true,
+              "teleconverterCompatibility": {
+                "SEL14TC": true,
+                "SEL20TC": true,
+                "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+                "references": {
+                  "SEL14TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                    "accessedAt": "2026-11-20T03:17:15.776Z"
+                  },
+                  "SEL20TC": {
+                    "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                    "accessedAt": "2026-11-20T03:17:15.791Z"
+                  }
+                }
+              }
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.focal.min",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 600,
+          "unit": "mm",
+          "claimId": "claim-1c1ee32509c39fd1889b",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-fa9ef7b48b28fd45",
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "FE 600mm F6.3 GM OSS"
+            },
+            "conditions": {
+              "actualOpticalFocal": true,
+              "unpromotedOperations": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다.",
+              "officialProductExcerpt": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.formatCoverage",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "full-frame",
+          "unit": null,
+          "claimId": "claim-675f245bcbba415887a6",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "포맷"
+            },
+            "conditions": {
+              "physicalMountSourceText": "소니 E-마운트"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": "2.5 m; focus mode unspecified",
+          "unit": null,
+          "claimId": "claim-92bb6dbc352289b638cf",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리: reviewed condition summary"
+            },
+            "conditions": {
+              "sourceCondition": "2.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.25,
+              "publishedMaximumMagnificationText": "0.25",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                108,
+                263
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.minFocusM",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 2.5,
+          "unit": "m",
+          "claimId": "claim-130db107a785c45d30ef",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "최소 초점 거리"
+            },
+            "conditions": {
+              "sourceCondition": "2.5 m; focus mode unspecified",
+              "nativeMaximumMagnification": 0.25,
+              "publishedMaximumMagnificationText": "0.25",
+              "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+              "afMfDependentMinimum": "unspecified unless explicitly noted",
+              "publishedDiameterLengthMm": [
+                108,
+                263
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.stabilization",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": true,
+          "unit": null,
+          "claimId": "claim-756aeb26e48cbe9eaa4c",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "손떨림 보정 (STEADYSHOT)"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "bodyIbisNotAsserted": true,
+              "sourceText": "Optical SteadyShot™"
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 995,
+          "unit": "g",
+          "claimId": "claim-3d95e04853dec25a5aab",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-631fa042a16dc697",
+            "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+            "locator": {
+              "section": "Exact-model lens specifications",
+              "row": "무게"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes detachable tripod foot",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                108,
+                263
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+            }
+          },
+          "reviewRequired": true
+        },
+        {
+          "path": "specs.weight",
+          "category": "new-product",
+          "canonicalValue": null,
+          "incomingValue": 995,
+          "unit": "g",
+          "claimId": "claim-76341e6f4846814664e1",
+          "canonicalSources": [],
+          "incomingSource": {
+            "sourceId": "source-fa9ef7b48b28fd45",
+            "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+            "locator": {
+              "section": "Official product features",
+              "row": "Official product weight and tripod condition"
+            },
+            "conditions": {
+              "lensOnly": true,
+              "tripodMountBasis": "excludes detachable tripod foot",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                108,
+                263
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "sourceText": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다."
+            }
+          },
+          "reviewRequired": true
+        }
+      ]
+    }
+  ]
+}

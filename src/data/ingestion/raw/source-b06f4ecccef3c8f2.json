@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f45gm/specifications",
+  "documentTitle": "FE 400 mm F4.5 GM OSS — spec",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:39.576Z",
+  "evidenceScope": "Exact-model spec evidence. ",
+  "evidenceExcerpt": [
+    {
+      "field": "초점 거리(MM)",
+      "value": 400,
+      "unit": "mm"
+    },
+    {
+      "field": "최대 구경 (F)",
+      "value": 4.5,
+      "unit": null
+    },
+    {
+      "field": "포맷",
+      "value": "35mm 풀프레임",
+      "unit": null
+    },
+    {
+      "field": "손떨림 보정 (STEADYSHOT)",
+      "value": true,
+      "unit": null
+    },
+    {
+      "field": "필터 직경(MM)",
+      "value": 95,
+      "unit": "mm"
+    },
+    {
+      "field": "무게",
+      "value": 994,
+      "unit": "g"
+    },
+    {
+      "field": "최소 초점 거리",
+      "value": 2.5,
+      "unit": "m"
+    },
+    {
+      "field": "최소 초점 거리: reviewed condition summary",
+      "value": "2.5 m; focus mode unspecified",
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-400-f45-gm-oss",
+      "manufacturerModelCode": "SEL400F45GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 400 mm F4.5 GM OSS",
+        "brand": "Sony",
+        "model": "SEL400F45GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 400,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": true,
+              "SEL20TC": true,
+              "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.focal.max",
+          "evidenceRef": 0,
+          "rawValue": 400,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": true,
+              "SEL20TC": true,
+              "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.wide",
+          "evidenceRef": 1,
+          "rawValue": 4.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "wide",
+            "minimumSelectableAperture": "32"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.tele",
+          "evidenceRef": 1,
+          "rawValue": 4.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "tele",
+            "minimumSelectableAperture": "32"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.formatCoverage",
+          "evidenceRef": 2,
+          "rawValue": "35mm 풀프레임",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "포맷"
+          },
+          "conditions": {
+            "physicalMountSourceText": "소니 E-마운트"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.stabilization",
+          "evidenceRef": 3,
+          "rawValue": true,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "손떨림 보정 (STEADYSHOT)"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "bodyIbisNotAsserted": true,
+            "sourceText": "Optical SteadyShot™"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.filterMm",
+          "evidenceRef": 4,
+          "rawValue": 95,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "필터 직경(MM)"
+          },
+          "conditions": {
+            "publishedAttachment": "95 mm front",
+            "frontFilterCandidate": 95
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.weight",
+          "evidenceRef": 5,
+          "rawValue": 994,
+          "rawUnit": "g",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "무게"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "tripodMountBasis": "excludes detachable tripod foot",
+            "hoodCapsBasis": "unspecified",
+            "publishedDiameterLengthMm": [
+              108,
+              242
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 6,
+          "rawValue": 2.5,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리"
+          },
+          "conditions": {
+            "sourceCondition": "2.5 m; focus mode unspecified",
+            "nativeMaximumMagnification": 0.18,
+            "publishedMaximumMagnificationText": "0.18",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              108,
+              242
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "evidenceRef": 7,
+          "rawValue": "2.5 m; focus mode unspecified",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리: reviewed condition summary"
+          },
+          "conditions": {
+            "sourceCondition": "2.5 m; focus mode unspecified",
+            "nativeMaximumMagnification": 0.18,
+            "publishedMaximumMagnificationText": "0.18",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              108,
+              242
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ]
+    }
+  ],
+  "contentDigest": "4bd1266511bf4f1320ebb0b313c240a9a5dbaa0a77192cfcf3cd7090c9b5bd83",
+  "sourceId": "source-b06f4ecccef3c8f2"
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+  "documentTitle": "FE 400mm F2.8 GM OSS — historical-weight",
+  "documentVersion": "2018-09-05",
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:56.596Z",
+  "evidenceScope": "Exact-model historical-weight evidence. Historical 2897g retained as documentary value; current mass unresolved.",
+  "evidenceExcerpt": [
+    {
+      "field": "Official weight observation withheld after conflict review",
+      "value": null,
+      "unit": null
+    },
+    {
+      "field": "SEL400F28GM FE 400mm F2.8 GM OSS",
+      "value": 400,
+      "unit": "mm"
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-400-f28-gm-oss",
+      "manufacturerModelCode": "SEL400F28GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 400mm F2.8 GM OSS",
+        "brand": "Sony",
+        "model": "SEL400F28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.weight",
+          "evidenceRef": 0,
+          "rawValue": null,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "Official weight observation withheld after conflict review"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+            "hoodCapsBasis": "unspecified",
+            "publishedDiameterLengthMm": [
+              158.1,
+              359
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+            "withheld": true,
+            "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+            "documentaryWeights": [
+              {
+                "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                "observedGrams": 2895,
+                "publicationDate": null,
+                "accessedAt": "2026-11-20T03:16:39.839Z"
+              },
+              {
+                "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                "observedGrams": 2897,
+                "publicationDate": "2018-09-05",
+                "accessedAt": "2026-11-20T03:16:56.596Z"
+              },
+              {
+                "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                "observedGrams": 2895,
+                "publicationDate": null,
+                "accessedAt": "2026-11-20T03:16:59.218Z"
+              }
+            ],
+            "noAveraging": true,
+            "sourceObservedGrams": 2897,
+            "sourcePublicationDate": "2018-09-05",
+            "sourceText": "2018-09-05. SEL400F28GM. 동급 렌즈 대비 가장 가벼운 2,897g의 무게. Footnote 2 identifies 35mm full-frame 400mm F2.8 class, Sony survey June 2018; tripod inclusion and specification revision not stated."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 1,
+          "rawValue": 400,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model official record",
+            "row": "SEL400F28GM FE 400mm F2.8 GM OSS"
+          },
+          "conditions": {
+            "documentaryWeightConflict": {
+              "lensOnly": true,
+              "tripodMountBasis": "current KR/US spec 2895 g; 2018 KR release 2897 g; configuration or cause unresolved",
+              "hoodCapsBasis": "unspecified",
+              "publishedDiameterLengthMm": [
+                158.1,
+                359
+              ],
+              "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+              "withheld": true,
+              "reason": "Current KR and US specs agree on 2895g. No official explanation of configuration/revision vs historical 2897g was found. Preserve both documentary claims and promote only null weight.",
+              "documentaryWeights": [
+                {
+                  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:39.839Z"
+                },
+                {
+                  "url": "https://www.sony.co.kr/handler/DisplayNewsList-Detail?BBSTYPESEQ=112&noticeNo=29875",
+                  "observedGrams": 2897,
+                  "publicationDate": "2018-09-05",
+                  "accessedAt": "2026-11-20T03:16:56.596Z"
+                },
+                {
+                  "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel400f28gm/specifications",
+                  "observedGrams": 2895,
+                  "publicationDate": null,
+                  "accessedAt": "2026-11-20T03:16:59.218Z"
+                }
+              ],
+              "noAveraging": true
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ]
+    }
+  ],
+  "contentDigest": "9b5843386d96424ffe092c552f3749ad8f85d50ced010333fd64476ec9f5804b",
+  "sourceId": "source-719a45d8f1b646ae"
+}

@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-007",
+  "itemKey": "sony-fe-600-f63-gm-oss",
+  "manufacturerModelCode": "SEL600F63GM",
+  "productType": "lens",
+  "identityMapping": {
+    "manufacturer": "Sony",
+    "manufacturerModelCode": "SEL600F63GM",
+    "productId": "sony-fe-600-f63-gm-oss",
+    "productType": "lens",
+    "variantKey": null
+  },
+  "identityEvidence": {
+    "evidenceId": "identity-3ea9399ae9b55d945325",
+    "sourceId": "source-fa9ef7b48b28fd45",
+    "evidenceRef": 2,
+    "locator": {
+      "section": "Sony official exact-model product",
+      "row": "SEL600F63GM"
+    },
+    "verification": "verified",
+    "reviewedAt": "2026-11-20",
+    "reviewer": "GPT-6.1 Sol"
+  },
+  "product": {
+    "id": "sony-fe-600-f63-gm-oss",
+    "name": "Sony FE 600mm F6.3 GM OSS",
+    "brand": "Sony",
+    "model": "SEL600F63GM",
+    "aliases": [],
+    "mount": "Sony E",
+    "type": "prime",
+    "specs": {
+      "aperture": {
+        "tele": 6.3,
+        "wide": 6.3
+      },
+      "filterMm": 95,
+      "focal": {
+        "max": 600,
+        "min": 600
+      },
+      "formatCoverage": "full-frame",
+      "minFocusConditions": "2.5 m; focus mode unspecified",
+      "minFocusM": 2.5,
+      "stabilization": true,
+      "weight": 995
+    }
+  },
+  "source": {
+    "sourceId": "source-fa9ef7b48b28fd45",
+    "sourceType": "manufacturer",
+    "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+    "publisher": "Sony",
+    "documentTitle": "FE 600mm F6.3 GM OSS — product",
+    "documentVersion": null,
+    "region": "KR",
+    "accessedAt": "2026-11-20T03:16:37.585Z",
+    "evidenceScope": "Exact-model product evidence. ",
+    "contentDigest": "81c40cb7dd1de38653336ac9ed64c94b760e55210f3499a8b6e24c2f8c9d33fe"
+  },
+  "sources": [
+    {
+      "sourceId": "source-2ad69feda6c67790",
+      "sourceType": "manufacturer",
+      "url": "https://support.d-imaging.sony.co.jp/www/cscs/lens_body/detail.php?area=gb&lang=en&prdct_name=SEL600F63GM&rel_prdct_name=ILCE-9",
+      "publisher": "Sony",
+      "documentTitle": "FE 600mm F6.3 GM OSS — body-condition",
+      "documentVersion": null,
+      "region": "GB",
+      "accessedAt": "2026-11-20T03:17:15.761Z",
+      "evidenceScope": "Exact-model body-condition evidence. ",
+      "contentDigest": "ee64f40cac983925b5e66492593d390c1feda681c3aad60f7572d781aa04967b"
+    },
+    {
+      "sourceId": "source-631fa042a16dc697",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel600f63gm/specifications",
+      "publisher": "Sony",
+      "documentTitle": "FE 600mm F6.3 GM OSS — spec",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:38.492Z",
+      "evidenceScope": "Exact-model spec evidence. ",
+      "contentDigest": "d270b6e7c630bd32bb281599ad8744d1c458d56442b2b5613dfc89619924333e"
+    },
+    {
+      "sourceId": "source-fa9ef7b48b28fd45",
+      "sourceType": "manufacturer",
+      "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel600f63gm",
+      "publisher": "Sony",
+      "documentTitle": "FE 600mm F6.3 GM OSS — product",
+      "documentVersion": null,
+      "region": "KR",
+      "accessedAt": "2026-11-20T03:16:37.585Z",
+      "evidenceScope": "Exact-model product evidence. ",
+      "contentDigest": "81c40cb7dd1de38653336ac9ed64c94b760e55210f3499a8b6e24c2f8c9d33fe"
+    }
+  ],
+  "claims": [
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.aperture.tele",
+      "value": 6.3,
+      "unit": null,
+      "rawValue": 6.3,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "tele",
+        "minimumSelectableAperture": "32"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-8cdd3b88337a0cb725c2"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.aperture.wide",
+      "value": 6.3,
+      "unit": null,
+      "rawValue": 6.3,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최대 구경 (F)"
+      },
+      "conditions": {
+        "apertureBasis": "geometric-f-number",
+        "endpoint": "wide",
+        "minimumSelectableAperture": "32"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-517f19aba251c1343ffb"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.filterMm",
+      "value": 95,
+      "unit": "mm",
+      "rawValue": 95,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "필터 직경(MM)"
+      },
+      "conditions": {
+        "publishedAttachment": "95 mm front",
+        "frontFilterCandidate": 95
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-7e8953c061858422e334"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.focal.max",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-41dab3d981872c089f70"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.focal.min",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-2ad69feda6c67790",
+      "locator": {
+        "section": "Sony exact lens/body compatibility",
+        "row": "FE 600mm F6.3 GM OSS / SEL600F63GM"
+      },
+      "conditions": {
+        "bodySpecific": true,
+        "officialRestrictions": "SEL600F63GM + ILCE-9: Camera firmware Ver.3.00 enables MODE3, aperture drive in AF, and APS-C S35/Full Frm Sel. function ring. With SEL20TC, focal plane phase detection AF operates with camera system software version 5.00 or later.",
+        "teleconverterConfiguredFocalNotPromoted": true
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-c865b559dbfdda6b837e"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.focal.min",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "초점 거리(MM)"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "teleconverterExcluded": true,
+        "teleconverterCompatibility": {
+          "SEL14TC": true,
+          "SEL20TC": true,
+          "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+          "references": {
+            "SEL14TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+              "accessedAt": "2026-11-20T03:17:15.776Z"
+            },
+            "SEL20TC": {
+              "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+              "accessedAt": "2026-11-20T03:17:15.791Z"
+            }
+          }
+        }
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-ef661e4026164279cdfb"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.focal.min",
+      "value": 600,
+      "unit": "mm",
+      "rawValue": 600,
+      "rawUnit": "mm",
+      "unknown": false,
+      "sourceId": "source-fa9ef7b48b28fd45",
+      "locator": {
+        "section": "Official product features",
+        "row": "FE 600mm F6.3 GM OSS"
+      },
+      "conditions": {
+        "actualOpticalFocal": true,
+        "unpromotedOperations": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다.",
+        "officialProductExcerpt": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-1c1ee32509c39fd1889b"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.formatCoverage",
+      "value": "full-frame",
+      "unit": null,
+      "rawValue": "35mm 풀프레임",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "포맷"
+      },
+      "conditions": {
+        "physicalMountSourceText": "소니 E-마운트"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-675f245bcbba415887a6"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.minFocusConditions",
+      "value": "2.5 m; focus mode unspecified",
+      "unit": null,
+      "rawValue": "2.5 m; focus mode unspecified",
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리: reviewed condition summary"
+      },
+      "conditions": {
+        "sourceCondition": "2.5 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.25,
+        "publishedMaximumMagnificationText": "0.25",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          108,
+          263
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-92bb6dbc352289b638cf"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.minFocusM",
+      "value": 2.5,
+      "unit": "m",
+      "rawValue": 2.5,
+      "rawUnit": "m",
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "최소 초점 거리"
+      },
+      "conditions": {
+        "sourceCondition": "2.5 m; focus mode unspecified",
+        "nativeMaximumMagnification": 0.25,
+        "publishedMaximumMagnificationText": "0.25",
+        "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+        "afMfDependentMinimum": "unspecified unless explicitly noted",
+        "publishedDiameterLengthMm": [
+          108,
+          263
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-130db107a785c45d30ef"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.stabilization",
+      "value": true,
+      "unit": null,
+      "rawValue": true,
+      "rawUnit": null,
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "손떨림 보정 (STEADYSHOT)"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "bodyIbisNotAsserted": true,
+        "sourceText": "Optical SteadyShot™"
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-756aeb26e48cbe9eaa4c"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.weight",
+      "value": 995,
+      "unit": "g",
+      "rawValue": 995,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-631fa042a16dc697",
+      "locator": {
+        "section": "Exact-model lens specifications",
+        "row": "무게"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "excludes detachable tripod foot",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          108,
+          263
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-3d95e04853dec25a5aab"
+    },
+    {
+      "productId": "sony-fe-600-f63-gm-oss",
+      "path": "specs.weight",
+      "value": 995,
+      "unit": "g",
+      "rawValue": 995,
+      "rawUnit": "g",
+      "unknown": false,
+      "sourceId": "source-fa9ef7b48b28fd45",
+      "locator": {
+        "section": "Official product features",
+        "row": "Official product weight and tripod condition"
+      },
+      "conditions": {
+        "lensOnly": true,
+        "tripodMountBasis": "excludes detachable tripod foot",
+        "hoodCapsBasis": "unspecified",
+        "publishedDiameterLengthMm": [
+          108,
+          263
+        ],
+        "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+        "sourceText": "FE 600mm F6.3 GM OSS / SEL600F63GM\n995g(삼각대 발 제외). 초점 범위 리미터. 옵션 텔레컨버터를 사용하면 초점 길이를 1200mm까지 확장할 수 있습니다."
+      },
+      "verification": "verified",
+      "reviewedAt": "2026-11-20",
+      "reviewer": "GPT-6.1 Sol",
+      "claimId": "claim-76341e6f4846814664e1"
+    }
+  ]
+}

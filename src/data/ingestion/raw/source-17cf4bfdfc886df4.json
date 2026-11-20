@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/electronics/camera-lenses/sel100m28gm",
+  "documentTitle": "FE 100mm F2.8 Macro GM OSS — product",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:26.586Z",
+  "evidenceScope": "Exact-model product evidence. ",
+  "evidenceExcerpt": [
+    {
+      "field": "FE 100mm F2.8 Macro GM OSS",
+      "value": 100,
+      "unit": "mm"
+    },
+    {
+      "field": "0.26m and native 1.4x versus SEL20TC 2.8x",
+      "value": 0.26,
+      "unit": "m"
+    },
+    {
+      "field": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM",
+      "value": {
+        "manufacturerModelCode": "SEL100M28GM",
+        "productType": "lens",
+        "identity": {
+          "name": "Sony FE 100mm F2.8 Macro GM OSS",
+          "brand": "Sony",
+          "model": "SEL100M28GM",
+          "aliases": [],
+          "mount": "Sony E",
+          "type": "prime"
+        }
+      },
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-100-f28-macro-gm-oss",
+      "manufacturerModelCode": "SEL100M28GM",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 100mm F2.8 Macro GM OSS",
+        "brand": "Sony",
+        "model": "SEL100M28GM",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 100,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Official product features",
+            "row": "FE 100mm F2.8 Macro GM OSS"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "unpromotedOperations": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환.",
+            "officialProductExcerpt": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 1,
+          "rawValue": 0.26,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Official macro product features",
+            "row": "0.26m and native 1.4x versus SEL20TC 2.8x"
+          },
+          "conditions": {
+            "nativeMaximumMagnification": 1.4,
+            "withSEL20TCMaximumMagnification": 2.8,
+            "focusMechanism": "floating",
+            "focusLimiter": true,
+            "focusModes": [
+              "AF/MF",
+              "Full MF"
+            ],
+            "sourceText": "FE 100mm F2.8 Macro GM OSS / SEL100M28GM\n최대 1.4배 배율 또는 옵션으로 이용 가능한 텔레컨버터 사용 시 2.8배 배율. SEL20TC 및 SEL14TC 텔레컨버터 지원. SEL20TC 사용 시 최대 2.8배 배율. 유동 초점 기능. 초점 범위 리미터. AF/MF 및 전체 MF 간 전환."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ],
+      "identityEvidence": {
+        "evidenceRef": 2,
+        "locator": {
+          "section": "Sony official exact-model product",
+          "row": "SEL100M28GM"
+        },
+        "verification": "verified",
+        "reviewedAt": "2026-11-20",
+        "reviewer": "GPT-6.1 Sol"
+      }
+    }
+  ],
+  "contentDigest": "54da66e24c65602f36f33f32730ae3ac612ba418df1a3770ffdd719ee1704cda",
+  "sourceId": "source-17cf4bfdfc886df4"
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel30m35/specifications",
+  "documentTitle": "E 30mm F3.5 매크로 — spec",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:41.807Z",
+  "evidenceScope": "Exact-model spec evidence. ",
+  "evidenceExcerpt": [
+    {
+      "field": "초점 거리(MM)",
+      "value": 30,
+      "unit": "mm"
+    },
+    {
+      "field": "최대 구경 (F)",
+      "value": 3.5,
+      "unit": null
+    },
+    {
+      "field": "포맷",
+      "value": "APS-C",
+      "unit": null
+    },
+    {
+      "field": "필터 직경(MM)",
+      "value": 49,
+      "unit": "mm"
+    },
+    {
+      "field": "무게",
+      "value": 138,
+      "unit": "g"
+    },
+    {
+      "field": "최소 초점 거리",
+      "value": 0.095,
+      "unit": "m"
+    },
+    {
+      "field": "최소 초점 거리: reviewed condition summary",
+      "value": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-e-aps-c-30-f35-macro",
+      "manufacturerModelCode": "SEL30M35",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony E 30mm F3.5 매크로",
+        "brand": "Sony",
+        "model": "SEL30M35",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "prime"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 30,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": null,
+              "SEL20TC": null,
+              "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.focal.max",
+          "evidenceRef": 0,
+          "rawValue": 30,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": null,
+              "SEL20TC": null,
+              "sourceStatus": "Individual TC row absent and model absent from both Sony lists. Compatibility UNKNOWN.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.wide",
+          "evidenceRef": 1,
+          "rawValue": 3.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "wide",
+            "minimumSelectableAperture": "22"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.tele",
+          "evidenceRef": 1,
+          "rawValue": 3.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "tele",
+            "minimumSelectableAperture": "22"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.formatCoverage",
+          "evidenceRef": 2,
+          "rawValue": "APS-C",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "포맷"
+          },
+          "conditions": {
+            "physicalMountSourceText": "소니 E-마운트"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.filterMm",
+          "evidenceRef": 3,
+          "rawValue": 49,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "필터 직경(MM)"
+          },
+          "conditions": {
+            "publishedAttachment": "49 mm official filter diameter",
+            "frontFilterCandidate": 49
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.weight",
+          "evidenceRef": 4,
+          "rawValue": 138,
+          "rawUnit": "g",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "무게"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "tripodMountBasis": "hood/cap inclusion unspecified",
+            "hoodCapsBasis": "unspecified",
+            "publishedDiameterLengthMm": [
+              62,
+              55.5
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 5,
+          "rawValue": 0.095,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리"
+          },
+          "conditions": {
+            "sourceCondition": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+            "nativeMaximumMagnification": 1,
+            "publishedMaximumMagnificationText": "1",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              62,
+              55.5
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+            "minimumWorkingDistanceM": 0.024,
+            "workingDistanceReference": "Lens front to subject; distinct from 0.095m focusing distance.",
+            "workingDistanceSource": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "evidenceRef": 6,
+          "rawValue": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리: reviewed condition summary"
+          },
+          "conditions": {
+            "sourceCondition": "0.095 m minimum from sensor plane per Sony convention; 0.024 m working distance from front",
+            "nativeMaximumMagnification": 1,
+            "publishedMaximumMagnificationText": "1",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              62,
+              55.5
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred.",
+            "minimumWorkingDistanceM": 0.024,
+            "workingDistanceReference": "Lens front to subject; distinct from 0.095m focusing distance.",
+            "workingDistanceSource": "https://www.sony.co.kr/electronics/camera-lenses/sel30m35"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ]
+    }
+  ],
+  "contentDigest": "e3df6491bd4c58c8b2e72c9dcb291725f4c0b1f4ab74ebe7b774cc71bede68c7",
+  "sourceId": "source-cfda6fd2ba17098e"
+}

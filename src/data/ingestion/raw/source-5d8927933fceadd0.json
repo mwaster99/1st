@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "sourceType": "manufacturer",
+  "publisher": "Sony",
+  "url": "https://www.sony.co.kr/electronics/support/lenses-e-mount-lenses/sel100400mc/specifications",
+  "documentTitle": "FE 100-400mm F4.5 GM OSS — spec",
+  "documentVersion": null,
+  "region": "KR",
+  "language": "ko",
+  "accessedAt": "2026-11-20T03:16:28.433Z",
+  "evidenceScope": "Exact-model spec evidence. ",
+  "evidenceExcerpt": [
+    {
+      "field": "초점 거리(MM)",
+      "value": 100,
+      "unit": "mm"
+    },
+    {
+      "field": "초점 거리(MM)",
+      "value": 400,
+      "unit": "mm"
+    },
+    {
+      "field": "최대 구경 (F)",
+      "value": 4.5,
+      "unit": null
+    },
+    {
+      "field": "포맷",
+      "value": "35mm 풀프레임",
+      "unit": null
+    },
+    {
+      "field": "손떨림 보정 (STEADYSHOT)",
+      "value": true,
+      "unit": null
+    },
+    {
+      "field": "필터 직경(MM)",
+      "value": 95,
+      "unit": "mm"
+    },
+    {
+      "field": "무게",
+      "value": 1840,
+      "unit": "g"
+    },
+    {
+      "field": "최소 초점 거리",
+      "value": 0.64,
+      "unit": "m"
+    },
+    {
+      "field": "최소 초점 거리: reviewed condition summary",
+      "value": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+      "unit": null
+    }
+  ],
+  "items": [
+    {
+      "itemKey": "sony-fe-100-400-f45-gm-oss",
+      "manufacturerModelCode": "SEL100400MC",
+      "productType": "lens",
+      "identity": {
+        "name": "Sony FE 100-400mm F4.5 GM OSS",
+        "brand": "Sony",
+        "model": "SEL100400MC",
+        "aliases": [],
+        "mount": "Sony E",
+        "type": "zoom"
+      },
+      "observations": [
+        {
+          "path": "specs.focal.min",
+          "evidenceRef": 0,
+          "rawValue": 100,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": true,
+              "SEL20TC": true,
+              "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.focal.max",
+          "evidenceRef": 1,
+          "rawValue": 400,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "초점 거리(MM)"
+          },
+          "conditions": {
+            "actualOpticalFocal": true,
+            "teleconverterExcluded": true,
+            "teleconverterCompatibility": {
+              "SEL14TC": true,
+              "SEL20TC": true,
+              "sourceStatus": "Sony exact-model spec verifies both. Body-specific AF and firmware limits require combination review.",
+              "references": {
+                "SEL14TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL14TC",
+                  "accessedAt": "2026-11-20T03:17:15.776Z"
+                },
+                "SEL20TC": {
+                  "url": "https://support.d-imaging.sony.co.jp/www/cscs/accessories/compatibility.php?area=us&cat=8&lang=en&mdl=SEL20TC",
+                  "accessedAt": "2026-11-20T03:17:15.791Z"
+                }
+              }
+            }
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.wide",
+          "evidenceRef": 2,
+          "rawValue": 4.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "wide",
+            "minimumSelectableAperture": "32"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.aperture.tele",
+          "evidenceRef": 2,
+          "rawValue": 4.5,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최대 구경 (F)"
+          },
+          "conditions": {
+            "apertureBasis": "geometric-f-number",
+            "endpoint": "tele",
+            "minimumSelectableAperture": "32"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.formatCoverage",
+          "evidenceRef": 3,
+          "rawValue": "35mm 풀프레임",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "포맷"
+          },
+          "conditions": {
+            "physicalMountSourceText": "소니 E-마운트"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.stabilization",
+          "evidenceRef": 4,
+          "rawValue": true,
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "손떨림 보정 (STEADYSHOT)"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "bodyIbisNotAsserted": true,
+            "sourceText": "Optical SteadyShot™"
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.filterMm",
+          "evidenceRef": 5,
+          "rawValue": 95,
+          "rawUnit": "mm",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "필터 직경(MM)"
+          },
+          "conditions": {
+            "publishedAttachment": "95 mm front plus separate 40.5 mm drop-in",
+            "frontFilterCandidate": 95,
+            "frontFilterDiameterMm": 95,
+            "dropInFilterDiameterMm": 40.5
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.weight",
+          "evidenceRef": 6,
+          "rawValue": 1840,
+          "rawUnit": "g",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "무게"
+          },
+          "conditions": {
+            "lensOnly": true,
+            "tripodMountBasis": "includes tripod foot per KR gallery",
+            "hoodCapsBasis": "unspecified",
+            "publishedDiameterLengthMm": [
+              119.8,
+              328
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusM",
+          "evidenceRef": 7,
+          "rawValue": 0.64,
+          "rawUnit": "m",
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리"
+          },
+          "conditions": {
+            "sourceCondition": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+            "nativeMaximumMagnification": 0.25,
+            "publishedMaximumMagnificationText": "0.25",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              119.8,
+              328
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        },
+        {
+          "path": "specs.minFocusConditions",
+          "evidenceRef": 8,
+          "rawValue": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+          "rawUnit": null,
+          "locator": {
+            "section": "Exact-model lens specifications",
+            "row": "최소 초점 거리: reviewed condition summary"
+          },
+          "conditions": {
+            "sourceCondition": "0.64–1.5 m in the published range; W/T and AF/MF not separately labeled in spec",
+            "nativeMaximumMagnification": 0.25,
+            "publishedMaximumMagnificationText": "0.25",
+            "ratioMeaning": "dimensionless native image/subject ratio; 1:1=1 and 1:2=0.5",
+            "afMfDependentMinimum": "unspecified unless explicitly noted",
+            "publishedDiameterLengthMm": [
+              119.8,
+              328
+            ],
+            "measurementBasis": "Published Sony D x L; hood/caps and exact extension state not inferred."
+          },
+          "verification": "verified",
+          "reviewedAt": "2026-11-20",
+          "reviewer": "GPT-6.1 Sol"
+        }
+      ]
+    }
+  ],
+  "contentDigest": "9d9ee17a89f5bd0684933133f7f870842bb6c050bcde4c113ae1b9d3b858d0ed",
+  "sourceId": "source-5d8927933fceadd0"
+}
