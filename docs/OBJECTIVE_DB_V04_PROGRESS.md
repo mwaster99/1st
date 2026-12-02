@@ -1,5 +1,13 @@
 # Objective DB v0.4 진행 기록
 
+## Lens phase — Sony E-Mount coverage audit — 2026-12-02
+
+**감사 완료, 1차 coverage 완료 선언 보류.** 렌더링된 Sony Korea 공식 갤러리 73카드는 그대로다. SEL814G의 공식 단품 판매가와 스토어를 확인해 기존 현행 69개에서 **70개**로 갱신했다. 등록 및 production provenance **69/70**, 신규 현행 미처리 **SEL814G 1개**. SEL28702는 한국 단품 출시 미확인 상태로, Sony Korea 지원의 α7 V 키트 구성 근거를 별도 기록했다. TC 2개는 별도 범위다.
+
+등록 69개 모두 identity 1:1, 중복/오연결 0. Canonical objective known leaf 673개에 대해 보존된 공식 발췌·정규화·승인·fieldEvidence 일치. 최신 개별 사양은 특수/미확인 항목 표본으로 교차 확인했다. Canonical UNKNOWN 17개 중 OSS 보강 2개, 보류 15개. SEL400F28GM 2,895/2,897g는 null 유지. STF/시네 F/T 밝기 비교와 APS-C 커버리지 소비 오류는 P1 추천 backlog다.
+
+Batch 001~008 artifact 296개, 누락/digest mismatch 0. Sealed 8개 전부 격리 actual no-op과 순수 replay 통과. 전체 **533/533**, Objective **506/506**, Sony lens **151/151**, body/brand **248/248**. Canonical 165/99/264 및 SHA-256 동일, production apply 0회. [48항목 감사 보고](OBJECTIVE_DB_SONY_LENS_COVERAGE_AUDIT.md) · [감사 snapshot](../src/data/ingestion/sony-e-lenses-coverage-audit-2026-12-02.json). 후속은 별도 승인으로 SEL814G를 등록하고 현행 분모를 재대조하는 작업이다.
+
 ## Lens phase — Sony STF Production Pilot 008 완료 — 2026-11-20
 
 SEL100F28GM 1개를 단일 atomic transaction으로 신규 등록했다. Canonical **165/98/263 → 165/99/264**. 공식 갤러리73카드에서 현행69/upcoming2/TC2를 재확인했고 Batch001~008 production 기록은 **69/69, 현행 미처리0**이다. 최종 coverage 완료 선언은 별도 audit 이후에만 한다.
