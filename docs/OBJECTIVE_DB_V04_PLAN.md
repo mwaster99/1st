@@ -71,7 +71,7 @@ batch는 아래 순서로 **독립 manifest·diff·커밋**을 갖는다. 표의
 4. **validation → `validated` 또는 `rejected`:** 스키마, ID/alias, 단위, 도메인, 출처 leaf, 가격, 내부 일관성을 검사한다. 오류는 수정하거나 기각 사유를 남긴다. 다른 제품까지 함께 무작정 통과시키지 않는다.
 5. **canonical diff 검토:** 기존 값·제안 값·source/claim·측정 조건과 충돌을 한 경로씩 본다. 동일 값의 근거 추가와 미검증 값의 공식 교체도 명시적으로 승인한다. 충돌이 남으면 적용하지 않는다.
 6. **적용 → 테스트:** 승인된 diff만 canonical에 원자적으로 적용한다. `pnpm test`, `pnpm build`, `git diff --check`와 `git diff -- src/data/cameraProducts.json`을 확인한다. 실패 시 원인 수정 후 해당 게이트부터 재실행한다.
-7. **커밋/종료:** 해당 batch의 raw·staging·diff·manifest·canonical 결과를 한 커밋에 묶고 `Objective-Batch: <batchId>` 트레일러를 남긴다. 검증되지 않은 item은 `rejected` 상태와 사유를 보존하고, 후속 batch로 보류했다면 `disposition: deferred`와 후속 ID를, 영구 기각이면 `disposition: permanent`를 기록한다. 이 결정 없이 배치를 닫지 않는다. 커밋 해시는 Git에서 조회하고 manifest를 위해 사후 수정 커밋을 만들지 않는다.
+7. **커밋/종료:** 사용자가 local commit을 위임한 경우 해당 batch의 raw·staging·diff·manifest·canonical 결과를 한 커밋에 묶고 `Objective-Batch: <batchId>` 트레일러를 남긴다. 검증되지 않은 item은 `rejected` 상태와 사유를 보존하고, 후속 batch로 보류했다면 `disposition: deferred`와 후속 ID를, 영구 기각이면 `disposition: permanent`를 기록한다. 이 결정 없이 배치를 닫지 않는다. 커밋 해시는 Git에서 조회하고 manifest를 위해 사후 수정 커밋을 만들지 않는다.
 
 이 계약은 **수집 → 정규화 → validation → canonical diff 확인 → 테스트 → commit**의 최소 독립 단위다. 브랜드 전체가 끝나기를 기다리지 않는다. status는 현재 단계, 다음 명령, 미해결 이슈, 파일 digest, canonical digest 불일치, 커밋 유무를 보여준다.
 
@@ -84,8 +84,8 @@ batch는 아래 순서로 **독립 manifest·diff·커밋**을 갖는다. 표의
 | `normalized` | staging/identity/단위 이슈부터 validate; claim 재생성은 digest 불일치 때만 |
 | `validated` | 저장된 diff와 현재 canonical baseline 확인; 바뀌었으면 재diff·재승인 |
 | `rejected` | 사유와 attempt를 읽고 새 공식 근거/매핑으로 재시도하거나 제외 결정을 기록 |
-| `apply` 도중, 상태 기록 전 | manifest의 baseline/예상 결과 digest와 실제 canonical을 비교; baseline이면 적용 재시도, 예상 결과면 테스트부터 재개, 둘 다 아니면 중단·재diff |
-| `canonicalized`, 커밋 전 | canonical after-digest 확인, 테스트/빌드 및 diff 재검토 후 커밋 |
+| `apply` 도중, 상태 기록 전 | journal과 manifest, baseline/예상 after digest 및 실제 canonical을 확인. 남은 intent는 기존 `recover`로 처리한다. 어느 쪽도 일치하지 않으면 쓰기를 중단한다. |
+| `canonicalized`, 커밋 전 | canonical after-digest 확인, 테스트/빌드 및 diff 재검토. local commit 권한이 주어진 경우에만 커밋 |
 | 커밋 직후 | Git 트레일러와 manifest 상태 확인; 같으면 닫고 다음 batch로 이동 |
 
 재개 시 읽기 순서는 `git status --short` → 이 문서/기술 설계의 해당 절 → batch manifest → `status` 출력 → 필요한 raw/staging/diff 한정이다. 이미 끝난 브랜드를 처음부터 다시 훑지 않는다. manifest를 `OBJECTIVE_DB_PROGRESS.md` 같은 서술형 단일 파일 대신 기계가 읽는 batch별 파일로 분리해 병렬 작업 충돌을 줄인다. 사용량 제한에 걸리면 현재 게이트의 산출물·상태를 저장하고 종료한다. 불완전한 수집을 `validated`나 `canonicalized`로 표시하지 않는다.
@@ -114,3 +114,12 @@ batch는 아래 순서로 **독립 manifest·diff·커밋**을 갖는다. 표의
 4. 읽기 전용 `status`, `normalize`, `validate`, `diff`와 핵심 거절/재실행 테스트를 구현한다.
 5. canonical 변경 0, 기존 테스트/build 통과, 재실행 시 동일 diff/digest를 확인한다.
 6. 결과를 보고하고 **`apply` 구현 직전**에 멈춘다. 그다음 세션은 단계 2부터 시작한다.
+
+## 8. 현행 우선순위
+
+실행 기준은 [제조사 playbook](DB_INGESTION_PLAYBOOK.md)과 [자율 운영 및 목표 템플릿](AUTONOMOUS_DEVELOPMENT.md)이다. 최신 수량은 [진행 기록](OBJECTIVE_DB_V04_PROGRESS.md)을 사용한다.
+
+1. Sony 한국 공식 현행 단품 범위의 SEL814G를 검증하고 완료 조건을 재판정한다. SEL28702의 키트/단품 상태는 별도 추적한다.
+2. [Sony 렌즈 감사](OBJECTIVE_DB_SONY_LENS_COVERAGE_AUDIT.md)의 OSS 보강 2개, 보류 UNKNOWN 15개, 무게 기준 및 조건부 사양은 후속 데이터 작업으로 유지한다.
+3. 추천 품질 후속에서는 STF/시네 F/T 비교, 풀프레임/APS-C 실제 촬영 영역, 어안/직선 투영, 조건부 화각과 무게·초점 정보를 구분한다. 제품별 사양의 사실 검증과 추천 해석을 각각 검증한다. [STF 이슈](OBJECTIVE_DB_STF_BRIGHTNESS_BACKLOG.md)
+4. 다음 제조사는 별도 목표로 단일 마운트 제품군을 검토한다. 복수 마운트의 공통 모델/variant 정책을 preflight에서 검증한다. Price DB·Experience DB는 기존 분리 계획에 따른다.

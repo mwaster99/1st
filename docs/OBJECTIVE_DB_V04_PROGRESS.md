@@ -1,5 +1,11 @@
 # Objective DB v0.4 진행 기록
 
+## 자율 개발 v1 및 Sony SEL814G preflight — 2026-12-02
+
+[AGENTS.md](../AGENTS.md), [자율 운영·목표 템플릿](AUTONOMOUS_DEVELOPMENT.md), [수집 playbook](DB_INGESTION_PLAYBOOK.md)으로 제조사별 운영 및 재개 절차를 정리했다. Sony 공식 한국 현행 단품은 **70개**, production **69개**, 미처리 **SEL814G 1개**로 재확인했다. SEL28702는 단품 출시 미확인 유지.
+
+SEL814G 공식 증거 2개, worker 실호출 1회 / 1,388토큰, 격리 validate/diff/atomic apply/reapply 완료. 실제 비교에서 14mm 어안과 직선 투영의 화각을 같게 판단하는 문제가 재현되어 **production 승인 전 보류**. Canonical **165/99/264**와 해시 동일, 기존 artifact 보존. 전체 535 / Objective 508 / Sony lens 153 / body·brand 248 통과. [25항목 완료 보고](OBJECTIVE_DB_AUTONOMOUS_V1_PILOT.md) · [재개 checkpoint](../src/data/ingestion/sony-e-lenses-sel814g-preflight-009.json).
+
 ## Lens phase — Sony E-Mount coverage audit — 2026-12-02
 
 **감사 완료, 1차 coverage 완료 선언 보류.** 렌더링된 Sony Korea 공식 갤러리 73카드는 그대로다. SEL814G의 공식 단품 판매가와 스토어를 확인해 기존 현행 69개에서 **70개**로 갱신했다. 등록 및 production provenance **69/70**, 신규 현행 미처리 **SEL814G 1개**. SEL28702는 한국 단품 출시 미확인 상태로, Sony Korea 지원의 α7 V 키트 구성 근거를 별도 기록했다. TC 2개는 별도 범위다.

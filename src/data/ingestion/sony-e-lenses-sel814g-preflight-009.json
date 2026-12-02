@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "batchId": "production-sony-e-lenses-009",
+  "objective": "Autonomous Development Framework v1 pilot. Verify Sony Korea current SEL814G and prepare safely resumable ingestion.",
+  "baseline": {
+    "branch": "main",
+    "head": "a21b1628576dcc101c76d398ba03f0576f238834",
+    "remoteMain": "a21b1628576dcc101c76d398ba03f0576f238834",
+    "canonicalSha256": "7123f9c84f001269e292d9f4269623ce8fdadf083b6f50e55f631869c3bc6da5",
+    "bodies": 165,
+    "lenses": 99,
+    "total": 264
+  },
+  "scope": {
+    "manufacturer": "Sony",
+    "region": "KR",
+    "mount": "Sony E",
+    "productClass": "released/current standalone first-party lens",
+    "models": [
+      "SEL814G"
+    ]
+  },
+  "inventory": {
+    "url": "https://www.sony.co.kr/lenses/gallery",
+    "accessedAt": "2026-12-02T03:17:03.929Z",
+    "priorAudit": "sony-e-lenses-coverage-audit-2026-12-02.json",
+    "renderedSkus": [
+      "SEL400F45GMW.SYX",
+      "SEL600F63GMW.SYX",
+      "SEL814GB.SYX",
+      "SEL100400B.SYX",
+      "SEL100400MCQSYX",
+      "SEL28702.AMEA",
+      "SEL100M28GM.AMEA",
+      "SEL50150GM.AMEA",
+      "SEL400800G.AMEA",
+      "SEL16F18G.AMEA",
+      "SEL2870GM.AMEA",
+      "SEL85F14GM2.AMEA",
+      "SEL1625G.AMEA",
+      "SEL2450G.AMEA",
+      "SEL300F28GM/SYX",
+      "SEL1635GM2/QSYX",
+      "SEL70200G2/CSYX",
+      "SEL50F14GM/CSYX",
+      "SEL2070G//Q SYX",
+      "SELP1020G//CSYX",
+      "SEL15F14G//CSYX",
+      "SEL11F18//C SYX",
+      "SEL2470GM2/QSYX",
+      "SELP1635G//CSYX",
+      "SEL70200GM2QSYX",
+      "SEL14F18GM/CSYX",
+      "SEL24F28G//CSYX",
+      "SEL40F25G//CSYX",
+      "SEL50F25G//CSYX",
+      "SEL50F12GM/QSYX",
+      "SEL35F14GM/QSYX",
+      "SELC1635G SYX",
+      "SEL2860//C SYX",
+      "SEL1224GM//CSYX",
+      "SEL20F18G//QSYX",
+      "SEL1655G//C SYX",
+      "SEL35F28Z AE",
+      "SEL55F18Z AE",
+      "SEL70200G AE",
+      "SEL70200GM/QSYX",
+      "SEL85F14GM/QSYX",
+      "SEL90M28G//QSYX",
+      "SEL100F28GM SYX",
+      "SEL14TC//Q SYX",
+      "SEL20TC//Q SYX",
+      "SEL70350G//CSYX",
+      "SEL600F40GM/SYX",
+      "SEL35F18F//CSYX",
+      "SEL200600G/CSYX",
+      "SEL135F18GM SYX",
+      "SEL400F28GM SYX",
+      "SEL24F14GM SYX",
+      "SEL24105G SYX",
+      "SEL1635GM SYX",
+      "SEL1224G SYX",
+      "SEL100400GM SYX",
+      "SEL85F18 SYX",
+      "SELP18105G AE",
+      "SEL20F28//Q AE",
+      "SEL24240//C SYX",
+      "SEL2470GM//QSYX",
+      "SEL2470Z AE",
+      "SEL24F18Z AE",
+      "SEL28F20//Q SYX",
+      "SELP28135G/CSYX",
+      "SEL30M35//C SYX",
+      "SEL35F14Z//QSYX",
+      "SEL50F14Z//QSYX",
+      "SEL50F18 AE",
+      "SEL50F18F//CSYX",
+      "SEL50M28//C SYX",
+      "SEL55210 AE",
+      "SEL70300G//CSYX"
+    ],
+    "currentCodes": [
+      "SEL100400",
+      "SEL100400GM",
+      "SEL100400MC",
+      "SEL100F28GM",
+      "SEL100M28GM",
+      "SEL11F18",
+      "SEL1224G",
+      "SEL1224GM",
+      "SEL135F18GM",
+      "SEL14F18GM",
+      "SEL15F14G",
+      "SEL1625G",
+      "SEL1635GM",
+      "SEL1635GM2",
+      "SEL1655G",
+      "SEL16F18G",
+      "SEL200600G",
+      "SEL2070G",
+      "SEL20F18G",
+      "SEL20F28",
+      "SEL24105G",
+      "SEL24240",
+      "SEL2450G",
+      "SEL2470GM",
+      "SEL2470GM2",
+      "SEL2470Z",
+      "SEL24F14GM",
+      "SEL24F18Z",
+      "SEL24F28G",
+      "SEL2860",
+      "SEL2870GM",
+      "SEL28F20",
+      "SEL300F28GM",
+      "SEL30M35",
+      "SEL35F14GM",
+      "SEL35F14Z",
+      "SEL35F18F",
+      "SEL35F28Z",
+      "SEL400800G",
+      "SEL400F28GM",
+      "SEL400F45GM",
+      "SEL40F25G",
+      "SEL50150GM",
+      "SEL50F12GM",
+      "SEL50F14GM",
+      "SEL50F14Z",
+      "SEL50F18",
+      "SEL50F18F",
+      "SEL50F25G",
+      "SEL50M28",
+      "SEL55210",
+      "SEL55F18Z",
+      "SEL600F40GM",
+      "SEL600F63GM",
+      "SEL70200G",
+      "SEL70200G2",
+      "SEL70200GM",
+      "SEL70200GM2",
+      "SEL70300G",
+      "SEL70350G",
+      "SEL814G",
+      "SEL85F14GM",
+      "SEL85F14GM2",
+      "SEL85F18",
+      "SEL90M28G",
+      "SELC1635G",
+      "SELP1020G",
+      "SELP1635G",
+      "SELP18105G",
+      "SELP28135G"
+    ],
+    "cardSetMatchesPrior": true,
+    "teleconverters": [
+      "SEL14TC",
+      "SEL20TC"
+    ],
+    "standaloneUnconfirmed": [
+      "SEL28702"
+    ],
+    "addedCurrent": [],
+    "removedCurrent": [],
+    "releaseEvidence": {
+      "url": "https://store.sony.co.kr/product-view/136690815",
+      "accessedAt": "2026-12-02T03:17:17.376Z",
+      "confirmedModel": "SEL814G",
+      "retailPurchaseVisible": true
+    }
+  },
+  "products": {
+    "productionComplete": [
+      "SEL100400",
+      "SEL100400GM",
+      "SEL100400MC",
+      "SEL100F28GM",
+      "SEL100M28GM",
+      "SEL11F18",
+      "SEL1224G",
+      "SEL1224GM",
+      "SEL135F18GM",
+      "SEL14F18GM",
+      "SEL15F14G",
+      "SEL1625G",
+      "SEL1635GM",
+      "SEL1635GM2",
+      "SEL1655G",
+      "SEL16F18G",
+      "SEL200600G",
+      "SEL2070G",
+      "SEL20F18G",
+      "SEL20F28",
+      "SEL24105G",
+      "SEL24240",
+      "SEL2450G",
+      "SEL2470GM",
+      "SEL2470GM2",
+      "SEL2470Z",
+      "SEL24F14GM",
+      "SEL24F18Z",
+      "SEL24F28G",
+      "SEL2860",
+      "SEL2870GM",
+      "SEL28F20",
+      "SEL300F28GM",
+      "SEL30M35",
+      "SEL35F14GM",
+      "SEL35F14Z",
+      "SEL35F18F",
+      "SEL35F28Z",
+      "SEL400800G",
+      "SEL400F28GM",
+      "SEL400F45GM",
+      "SEL40F25G",
+      "SEL50150GM",
+      "SEL50F12GM",
+      "SEL50F14GM",
+      "SEL50F14Z",
+      "SEL50F18",
+      "SEL50F18F",
+      "SEL50F25G",
+      "SEL50M28",
+      "SEL55210",
+      "SEL55F18Z",
+      "SEL600F40GM",
+      "SEL600F63GM",
+      "SEL70200G",
+      "SEL70200G2",
+      "SEL70200GM",
+      "SEL70200GM2",
+      "SEL70300G",
+      "SEL70350G",
+      "SEL85F14GM",
+      "SEL85F14GM2",
+      "SEL85F18",
+      "SEL90M28G",
+      "SELC1635G",
+      "SELP1020G",
+      "SELP1635G",
+      "SELP18105G",
+      "SELP28135G"
+    ],
+    "notApplied": [
+      "SEL814G"
+    ],
+    "canonicalizedCurrentCount": 69
+  },
+  "identityMapping": {
+    "manufacturer": "Sony",
+    "manufacturerModelCode": "SEL814G",
+    "productId": "sony-fe-8-14-f35-fisheye-g",
+    "productType": "lens",
+    "reviewedAliases": []
+  },
+  "rawDocuments": [
+    {
+      "schemaVersion": 1,
+      "sourceType": "manufacturer",
+      "publisher": "Sony",
+      "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel814g?sku=sel814gb.syx",
+      "documentTitle": "FE 8–14mm F3.5 Fisheye G — Sony Korea product",
+      "documentVersion": null,
+      "region": "KR",
+      "language": "ko",
+      "accessedAt": "2026-12-02T03:17:12.617Z",
+      "evidenceScope": "Product heading, selected SKU and fisheye projection",
+      "evidenceExcerpt": [
+        {
+          "field": "8mm 원형 어안부터 14mm 대각선 어안 (풀프레임)",
+          "value": 8,
+          "unit": "mm"
+        },
+        {
+          "field": "FE 8~14mm F3.5 어안 G / SEL814G / SEL814GB.SYX",
+          "value": {
+            "manufacturerModelCode": "SEL814G",
+            "productType": "lens",
+            "identity": {
+              "name": "Sony FE 8-14mm F3.5 Fisheye G",
+              "brand": "Sony",
+              "model": "SEL814G",
+              "aliases": [],
+              "mount": "Sony E",
+              "type": "zoom"
+            }
+          },
+          "unit": null
+        }
+      ],
+      "items": [
+        {
+          "itemKey": "sony-fe-8-14-f35-fisheye-g",
+          "manufacturerModelCode": "SEL814G",
+          "productType": "lens",
+          "identity": {
+            "name": "Sony FE 8-14mm F3.5 Fisheye G",
+            "brand": "Sony",
+            "model": "SEL814G",
+            "aliases": [],
+            "mount": "Sony E",
+            "type": "zoom"
+          },
+          "observations": [
+            {
+              "path": "specs.focal.min",
+              "evidenceRef": 0,
+              "rawValue": 8,
+              "rawUnit": "mm",
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "8mm 원형 어안부터 14mm 대각선 어안 (풀프레임)"
+              },
+              "conditions": {
+                "opticalProjection": "fisheye",
+                "fullFrameAt8mm": "circular",
+                "fullFrameAt14mm": "diagonal",
+                "angleIsNotInferredFromFocalMm": true
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            }
+          ],
+          "identityEvidence": {
+            "evidenceRef": 1,
+            "locator": {
+              "section": "Product heading and selected SKU",
+              "row": "SEL814G"
+            },
+            "verification": "verified",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Codex"
+          }
+        }
+      ],
+      "contentDigest": "33c210499a41cdd9b45c635a6e2fdca3a940fe9b13da3e0fd55f2a435e56d604",
+      "sourceId": "source-9eb076d80d7ffec7"
+    },
+    {
+      "schemaVersion": 1,
+      "sourceType": "manufacturer",
+      "publisher": "Sony",
+      "url": "https://www.sony.co.kr/electronics/e-mount-lenses/sel814g/specifications",
+      "documentTitle": "FE 8–14mm F3.5 Fisheye G — Sony Korea specifications",
+      "documentVersion": null,
+      "region": "KR",
+      "language": "ko",
+      "accessedAt": "2026-12-02T03:17:12.628Z",
+      "evidenceScope": "Exact-model optical specifications including projection, filter and measurement conditions",
+      "evidenceExcerpt": [
+        {
+          "field": "초점 거리(MM): 8~14",
+          "value": 8,
+          "unit": "mm"
+        },
+        {
+          "field": "초점 거리(MM): 8~14",
+          "value": 14,
+          "unit": "mm"
+        },
+        {
+          "field": "최대 구경 (F): 3.5 / 최소 조리개(F): 22",
+          "value": 3.5,
+          "unit": null
+        },
+        {
+          "field": "마운트: 소니 E-마운트 / 포맷: 35mm 풀프레임",
+          "value": "35mm 풀프레임",
+          "unit": null
+        },
+        {
+          "field": "손떨림 보정 (STEADYSHOT): - (바디 통합)",
+          "value": false,
+          "unit": null
+        },
+        {
+          "field": "최소 초점 거리: 0.15m / 최대 배율(X): 0.22",
+          "value": 0.15,
+          "unit": "m"
+        },
+        {
+          "field": "최소 초점 거리: 0.15m",
+          "value": "Published 0.15 m; Sony does not separate AF/MF or zoom positions in this spec row.",
+          "unit": null
+        },
+        {
+          "field": "필터 직경(MM): - / 후면 필터 홀더: 시트 필터",
+          "value": null,
+          "unit": null
+        },
+        {
+          "field": "무게: 314g / 치수(D X L): 63.1 x 82.8mm",
+          "value": 314,
+          "unit": "g"
+        }
+      ],
+      "items": [
+        {
+          "itemKey": "sony-fe-8-14-f35-fisheye-g",
+          "manufacturerModelCode": "SEL814G",
+          "productType": "lens",
+          "identity": {
+            "name": "Sony FE 8-14mm F3.5 Fisheye G",
+            "brand": "Sony",
+            "model": "SEL814G",
+            "aliases": [],
+            "mount": "Sony E",
+            "type": "zoom"
+          },
+          "observations": [
+            {
+              "path": "specs.focal.min",
+              "evidenceRef": 0,
+              "rawValue": 8,
+              "rawUnit": "mm",
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "초점 거리(MM): 8~14"
+              },
+              "conditions": {
+                "opticalProjection": "fisheye",
+                "fullFrameAt8mm": "circular",
+                "fullFrameAt14mm": "diagonal",
+                "officialFullFrameAngleDeg": [
+                  180,
+                  180
+                ],
+                "officialAPSCEquivalentMm": [
+                  12,
+                  21
+                ],
+                "officialAPSCAngleDeg": [
+                  180,
+                  116
+                ],
+                "apsCAngleCondition": "Compatible APS-C interchangeable lens digital camera; see Sony footnote",
+                "angleIsNotInferredFromFocalMm": true,
+                "zoomMechanism": "internal manual zoom",
+                "teleconverters": {
+                  "SEL14TC": false,
+                  "SEL20TC": false
+                }
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.focal.max",
+              "evidenceRef": 1,
+              "rawValue": 14,
+              "rawUnit": "mm",
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "초점 거리(MM): 8~14"
+              },
+              "conditions": {
+                "opticalProjection": "fisheye",
+                "fullFrameAt8mm": "circular",
+                "fullFrameAt14mm": "diagonal",
+                "officialFullFrameAngleDeg": [
+                  180,
+                  180
+                ],
+                "officialAPSCEquivalentMm": [
+                  12,
+                  21
+                ],
+                "officialAPSCAngleDeg": [
+                  180,
+                  116
+                ],
+                "apsCAngleCondition": "Compatible APS-C interchangeable lens digital camera; see Sony footnote",
+                "angleIsNotInferredFromFocalMm": true,
+                "zoomMechanism": "internal manual zoom",
+                "teleconverters": {
+                  "SEL14TC": false,
+                  "SEL20TC": false
+                }
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.aperture.wide",
+              "evidenceRef": 2,
+              "rawValue": 3.5,
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "최대 구경 (F): 3.5 / 최소 조리개(F): 22"
+              },
+              "conditions": {
+                "minimumSelectableAperture": 22
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.aperture.tele",
+              "evidenceRef": 2,
+              "rawValue": 3.5,
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "최대 구경 (F): 3.5 / 최소 조리개(F): 22"
+              },
+              "conditions": {
+                "minimumSelectableAperture": 22
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.formatCoverage",
+              "evidenceRef": 3,
+              "rawValue": "35mm 풀프레임",
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "마운트: 소니 E-마운트 / 포맷: 35mm 풀프레임"
+              },
+              "conditions": {
+                "opticalProjection": "fisheye",
+                "fullFrameAt8mm": "circular",
+                "fullFrameAt14mm": "diagonal",
+                "officialFullFrameAngleDeg": [
+                  180,
+                  180
+                ],
+                "officialAPSCEquivalentMm": [
+                  12,
+                  21
+                ],
+                "officialAPSCAngleDeg": [
+                  180,
+                  116
+                ],
+                "apsCAngleCondition": "Compatible APS-C interchangeable lens digital camera; see Sony footnote",
+                "angleIsNotInferredFromFocalMm": true,
+                "zoomMechanism": "internal manual zoom",
+                "teleconverters": {
+                  "SEL14TC": false,
+                  "SEL20TC": false
+                }
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.stabilization",
+              "evidenceRef": 4,
+              "rawValue": false,
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "손떨림 보정 (STEADYSHOT): - (바디 통합)"
+              },
+              "conditions": {
+                "lensOnly": true,
+                "combinedStabilizationNotAsserted": true
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.minFocusM",
+              "evidenceRef": 5,
+              "rawValue": 0.15,
+              "rawUnit": "m",
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "최소 초점 거리: 0.15m / 최대 배율(X): 0.22"
+              },
+              "conditions": {
+                "maximumMagnification": 0.22,
+                "focusModeAndZoomPosition": "unspecified"
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.minFocusConditions",
+              "evidenceRef": 6,
+              "rawValue": "Published 0.15 m; Sony does not separate AF/MF or zoom positions in this spec row.",
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "최소 초점 거리: 0.15m"
+              },
+              "conditions": {
+                "focusModeAndZoomPosition": "unspecified"
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.filterMm",
+              "evidenceRef": 7,
+              "rawValue": null,
+              "rawUnit": null,
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "필터 직경(MM): - / 후면 필터 홀더: 시트 필터"
+              },
+              "conditions": {
+                "rearFilter": "sheet",
+                "templateSupplied": true,
+                "frontNumericThread": "not published"
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            },
+            {
+              "path": "specs.weight",
+              "evidenceRef": 8,
+              "rawValue": 314,
+              "rawUnit": "g",
+              "locator": {
+                "section": "SEL814G exact-model specifications",
+                "row": "무게: 314g / 치수(D X L): 63.1 x 82.8mm"
+              },
+              "conditions": {
+                "publishedDiameterLengthMm": [
+                  63.1,
+                  82.8
+                ],
+                "hoodCapsWeightInclusion": "unspecified"
+              },
+              "verification": "verified",
+              "reviewedAt": "2026-12-02",
+              "reviewer": "Codex"
+            }
+          ]
+        }
+      ],
+      "contentDigest": "25e25042ba87e70c7149bb02d8eab9f2e3459a0070a027f039fe31d78be06437",
+      "sourceId": "source-3b566307b79becfa"
+    }
+  ],
+  "worker": {
+    "logicalTaskId": "production-sony-e-lenses-009-sel814g",
+    "attemptLimit": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "usage": {
+          "inputTokens": 653,
+          "outputTokens": 735,
+          "totalTokens": 1388,
+          "cacheHitTokens": 0,
+          "cacheMissTokens": 653,
+          "estimatedCostUSD": null,
+          "costBasis": null
+        },
+        "timeout": false,
+        "failed": false
+      }
+    ],
+    "retryCount": 0,
+    "costKnown": false,
+    "costNote": "Provider usage returned; the configured pricing basis and monetary charge were not available.",
+    "extraction": {
+      "model": "SEL814G",
+      "officialName": "FE 8-14mm F3.5 Fisheye G",
+      "mount": "Sony E-mount",
+      "type": "zoom",
+      "formatCoverage": "35mm full-frame",
+      "focalMinMaxMm": [
+        8,
+        14
+      ],
+      "focalApscEquivalentMm": [
+        12,
+        21
+      ],
+      "projection": "fisheye",
+      "circleDiagonal": "8mm circular fisheye to 14mm diagonal fisheye on full frame (source-described)",
+      "angleOfView35mmDeg": [
+        180,
+        180
+      ],
+      "angleOfViewApscDeg": [
+        180,
+        116
+      ],
+      "angleApscCondition": "APS-C figures require compatible APS-C camera (source footnote)",
+      "maxApertureWideTele": [
+        3.5,
+        3.5
+      ],
+      "minAperture": 22,
+      "lensOss": false,
+      "lensOssNote": "SteadyShot dash; body-integrated stabilization; not lens OSS",
+      "minFocusM": 0.15,
+      "maxMagnification": 0.22,
+      "filterMm": null,
+      "filterNote": "front filter diameter dash; rear sheet filter template supplied; standard rear sheet filter holder (source-described)",
+      "weightG": 314,
+      "accessoryWeightNote": "no accessory weight inclusion specified",
+      "dimensionsDxLmm": [
+        63.1,
+        82.8
+      ],
+      "teleconverters": "1.4x and 2x TC incompatible",
+      "regionalSku": "SEL814GB.SYX (Korea retail, confirmed on Sony Store Korea)",
+      "zoomMechanism": "internal manual zoom (source-described)",
+      "uncertainties": [
+        "circle vs diagonal projection distinction derived from source text, not independently measured",
+        "no front filter thread",
+        "angle-of-view values are source-stated, not derived from focal length",
+        "zoomDesign unspecified beyond internal manual zoom",
+        "regional SKU applies to Korea only"
+      ]
+    },
+    "adopted": "Native focal, projection, F-number, format, rear filter, OSS, focus, mass and dimensions matched official evidence. Kept front filter null from dash, without turning that row into a categorical claim of mechanical incompatibility.",
+    "temporaryProbeRemoved": true
+  },
+  "state": {
+    "status": "blocked-before-approval",
+    "productionApplied": false,
+    "approval": null,
+    "transaction": null,
+    "lastSafeGate": "diff-reviewed-in-isolation",
+    "blocker": "Current recommendation comparison treats fisheye and rectilinear focal endpoints as equivalent framing. Public catalog would add SEL814G automatically; approval is held under the requested distortion gate.",
+    "resumeAt": "After projection-aware interpretation or safe quarantine is separately authorized and verified, recheck official status and current baseline, restore these raw documents and mapping, validate and review fresh diff, then perform explicit approval. Reuse the successful worker task.",
+    "raw": "saved in this checkpoint with model-owned evidence",
+    "staging": "reproducible from raw; no live staging artifact",
+    "validation": "passed in isolated CLI, publication held"
+  },
+  "isolatedVerification": {
+    "diffDigest": "792c26bea3874e4a173bde4111494e51fa67c4616db2f0f68df340857b9673f6",
+    "stagingDigest": "9364968911d2ce98c181cc17c1e403f9034e25263631083b951de0e9f227bf6f",
+    "reviewSummary": "Sony FE 8-14mm F3.5 Fisheye G (sony-fe-8-14-f35-fisheye-g)\noperation: new-product\nstatus: review-required\nsummary: 10 fields / 2 sources | evidence 0 | null-fill 0 | conflict 0 | new 10 | unknown 0",
+    "validation": {
+      "batchId": "production-sony-e-lenses-009",
+      "status": "validated",
+      "valid": true,
+      "items": [
+        {
+          "itemKey": "sony-fe-8-14-f35-fisheye-g",
+          "valid": true,
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    },
+    "productOperations": 1,
+    "candidate": {
+      "bodies": 165,
+      "lenses": 100,
+      "total": 265,
+      "canonicalDigest": "7f091de8ea10eb90a38702786dd1daae041653912779679e8c1f3f95efaf8bdc"
+    },
+    "applyStatus": "canonicalized",
+    "reapply": {
+      "status": "already-canonicalized",
+      "batchId": "production-sony-e-lenses-009",
+      "canonicalMatches": true
+    },
+    "canonicalValidation": true
+  },
+  "resumeInputs": {
+    "rawSourceIds": [
+      "source-9eb076d80d7ffec7",
+      "source-3b566307b79becfa"
+    ],
+    "rawDigests": [
+      "841ee7c6af5038bf3faa57c6e2cdbab265b85355c821ef22869800c16987b726",
+      "d410cba550191a6ab242469e3a3f8f9c6b11cf4206a42f44c4399fbcd215a2bd"
+    ],
+    "scope": "Reuse only after evidence and baseline recheck and projection gate resolution.",
+    "lastPipelineStep": "isolated diff reviewed",
+    "nextProductionStep": "restore raw+identity into one collected batch, normalize, validate and review diff against current baseline"
+  },
+  "recommendationReproduction": {
+    "onBaseline": "a21b1628576dcc101c76d398ba03f0576f238834",
+    "body": "sony-a7-iv",
+    "rectilinear": "sony-fe-14-f18-gm",
+    "automaticCandidate": true,
+    "focalComparison": {
+      "sameEndpointStatus": "maintained",
+      "sameEndpointSummary": "14–14mm → 14–14mm",
+      "actualZoomStatus": "improved",
+      "actualZoomSummary": "14–14mm → 8–14mm"
+    },
+    "sourceProjection": "Full-frame diagonal fisheye at 14mm; a single equivalent focal scalar is insufficient to compare framing."
+  },
+  "verification": {
+    "full": 535,
+    "objective": 508,
+    "sonyLens": 153,
+    "bodyBrand": 248,
+    "newPreflightRegression": 2,
+    "failures": 0,
+    "build": true,
+    "existingBundleSizeWarning": true,
+    "nodeCheck": true,
+    "diffCheck": true,
+    "canonicalValidation": true,
+    "protectedFilesUnchanged": 1137,
+    "productionApplyCalls": 0
+  }
+}
